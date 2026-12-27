@@ -46,6 +46,7 @@ function App() {
             <Route path="/multi-day-tours" element={<Tours />} />
             <Route path="/categories/:categoryId/:tourId" element={<Tour />} />
             <Route path="/categories/:categoryId/:tourId/booking" element={<BookingTour />} />
+            <Route path="/tour/booking" element={<BookingTour />} />
             <Route path="/about-us" element={<AboutUs />} />
             <Route path="/blogs" element={<Blogs />} />
             <Route path="/blogs/:id" element={<Blog />} />
