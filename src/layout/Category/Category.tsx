@@ -6,17 +6,17 @@ import { useTour } from "../../context/TourContext";
 import createSectionWithTitle from "../../components/sectionWithTitle/SectionWithTitle";
 import { useTranslation } from "react-i18next";
 
-const Tour = () => {
+const Category = () => {
   const { i18n } = useTranslation();
   const { selectedCategory } = useTour();
   const { title, description, tours } = selectedCategory;
   const navigate = useNavigate();
 
   return (
-    <>
+    <div className="mt-2">
       {createSectionWithTitle({ title, body: description, bgColor: "bg-white" })}
       {tours &&
-        <ToursCards showAllTours={true} tours={tours} />
+        <ToursCards tours={tours} />
       }
       <button
         onClick={() => navigate('/categories')}
@@ -25,8 +25,8 @@ const Tour = () => {
         <IoMdArrowBack />
         {i18n.t("goBack")}
       </button>
-    </>
+    </div>
   )
 };
 
-export default Tour;
+export default Category;

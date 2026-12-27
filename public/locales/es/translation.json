@@ -9,10 +9,13 @@
   "adults": "Adultos",
   "allTours": "Ver todos los tours",
   "booking": "Reservar",
+  "details": "Detalles",
+  "description": "Descripción",
   "bookingInfo": "Información de la reservación",
   "bookingNote": "Por favor confirmar la información de la reservación antes de enviar el correo",
   "blogs": [
     {
+      "shortTitle": "Ticos y Ticas",
       "title": "¿Por Qué se les Dice “Ticos y Ticas”? El Fascinante Origen de una Expresión Muy Costarricense",
       "date": "4 de octubre de 2024",
       "readingTime": "5 minutos de lectura",
@@ -26,6 +29,7 @@
       ]
     },
     {
+      "shortTitle": "Música, Sabor y Tradición en Limón",
       "title": "La Cultura Vibrante del Caribe Costarricense: Música, Sabor y Tradición en Limón",
       "date": "21 de enero de 2025",
       "readingTime": "5 minutos de lectura",
@@ -39,6 +43,7 @@
       ]
     },
     {
+      "shortTitle": "La Zona Azul de Costa Rica",
       "title": "Nicoya: La Zona Azul de Costa Rica y el Secreto de la Longevidad",
       "date": "28 de febrero de 2025",
       "readingTime": "5 minutos de lectura",
@@ -52,6 +57,7 @@
       ]
     },
     {
+      "shortTitle": "Biodiversidad Mundial",
       "title": "Costa Rica: Hogar del 6% de la Biodiversidad Mundial",
       "date": "15 de marzo de 2025",
       "readingTime": "5 minutos de lectura",
@@ -67,28 +73,82 @@
   ],
   "category1": {
     "body": "Somos fotógrafos profesionales de vida silvestre y expertos locales. Con profundo conocimiento en fotografía de selva tropical, te llevamos a los mejores lugares en el momento perfecto, asegurando luz natural óptima y encuentros inolvidables con la fauna. Captura imágenes espectaculares de la naturaleza salvaje de Costa Rica con nuestra agencia especializada en tours fotográficos.",
-    "title": "Expedición Fotográfica: Vida Silvestre en Corcovado"
+    "title": "Expedición Fotográfica de Vida Silvestre",
+    "shortTitle": "Fotografía de Vida Silvestre"
   },
   "category2": {
     "body": "Descubre la emoción en Costa Rica con tours de aventura como rafting, tirolesa, ATV, wakeboarding y rappel en cascadas. Explora la selva tropical, ríos y montañas con guías expertos. Vive experiencias llenas de adrenalina y naturaleza con la mejor agencia de viajes en Costa Rica, especializada en turismo de aventura.",
-    "title": "Aventura"
+    "title": "Aventura",
+    "shortTitle": "Aventura"
   },
   "category3": {
     "body": "Disfruta de playas paradisíacas, montañas y aguas termales naturales en Costa Rica. Relájate con el sonido del mar, explora paisajes impresionantes y desconéctate en un entorno de tranquilidad. Nuestros tours te llevan a los mejores destinos para descansar y vivir experiencias inolvidables con la agencia de viajes ideal para el turismo de relajación.",
-    "title": "Playa, Montaña y Sol"
+    "title": "Playa, Montaña y Sol",
+    "shortTitle": "Playa, Montaña y Sol"
   },
   "category4": {
     "body": "Explora los destinos más impresionantes de Costa Rica, desde los Top 10 más populares, como las aguas turquesas de Río Celeste, las playas paradisíacas de Santa Teresa, las aguas termales de La Fortuna y la cultura vibrante del Caribe, hasta lugares secretos que solo los locales conocen, como cataratas escondidas, caminatas entre volcanes y playas vírgenes. Vive experiencias inolvidables con la mejor agencia de viajes en Costa Rica.",
-    "title": "Nuestros Lugares Favoritos"
+    "title": "Nuestros Lugares Favoritos",
+    "shortTitle": "Nuestros Lugares Favoritos"
   },
   "childrensText": "Apartir de 2 Adultos son permitidos niños de 3-10 años ",
   "close": "Cerrar",
   "completeName": "Nombre completo",
   "contact": "Contacto",
   "discoverMore": "Descubrir más",
+  "disclaimerText": "*Tarifas con descuento para reservas en grupo.*",
   "email": "Correo",
   "endDate": "Fecha de regreso",
   "exploreMore": "Explorar más",
+  "footer": {
+    "company": {
+      "title": "Paticas Travel",
+      "description": "Experiencias a tu medida que conectan con la naturaleza, la cultura y las comunidades de Costa Rica."
+    },
+    "explore": {
+      "title": "Explora",
+      "tours": "Tours",
+      "blog": "Blog",
+      "about": "Sobre Nosotros",
+      "contact": "Contacto",
+      "faqs": "FAQs"
+    },
+    "support": {
+      "title": "Soporte al Cliente",
+      "terms": "Términos y Condiciones",
+      "privacy": "Política de Privacidad",
+      "cancel": "Política de Cancelación",
+      "payment": "Métodos de Pago",
+      "sustainability": "Sostenibilidad"
+    },
+    "contact": {
+      "title": "Contáctanos",
+      "location": "Alajuela, Costa Rica (cerca del Aeropuerto Juan Santamaría)",
+      "email": "info@paticastravel.com",
+      "phone": "+506 8775-8884"
+    },
+    "certifications": {
+      "tripadvisor": "Tripadvisor Travelers’ Choice",
+      "ict": "ICT – Instituto Costarricense de Turismo",
+      "nta": "NTA – National Tour Association",
+      "essential": "Esencial Costa Rica"
+    },
+    "newsletter": {
+      "text": "Recibe consejos de viajes, ofertas exclusivas e inspiración para tu próxima experiencia en Costa Rica",
+      "placeholder": "Ingresa tu correo electrónico",
+      "subscribe": "Suscribirse"
+    },
+    "bottom": {
+      "rights": "© 2025 Paticas Travel S.A. Todos los derechos reservados.",
+      "motto": "Porque viajar y vivir es lo mismo."
+    },
+    "notAvailableCard": {
+      "title": "Funcionalidad no disponible aún"
+    },
+    "notAvailableNewsLetter": {
+      "message": "El newsletter estará disponible próximamente."
+    }
+  },
   "followUs": "Mantente en contacto para proximas actualizaciones",
   "formErrors": {
     "email": {
@@ -107,6 +167,9 @@
     },
     "userName": {
       "required": "El nombre es requerido"
+    },
+    "description": {
+      "required": "La descripción es requerida"
     }
   },
   "founders": "Nuestras Fundadoras",
@@ -119,7 +182,7 @@
     "yoely": {
       "bio": "Estudiante de Administración Aduanera y Comercio Exterior en la Universidad de Costa Rica, Yoely es cofundadora de Paticas, una agencia de viajes líder en Costa Rica. Su pasión por el mundo del comercio internacional se refleja en cada experiencia que Paticas ofrece. Como encargada del área de marketing y servicio al cliente, aporta un enfoque fresco y dinámico que ha contribuido al éxito continuo de Paticas. Su energía y dedicación son la brújula que guía a nuestra empresa hacia nuevos horizontes en la industria de los viajes.",
       "name": "Yoely Jiménez",
-      "title": "CMO $ Co-Founder"
+      "title": "CMO & Co-Founder"
     },
     "yorlene": {
       "bio": "Yorlene Calderón Molina es el pilar fundamental de nuestro equipo en Paticas. Su vasta experiencia y apoyo incondicional han sido el motor que impulsó la creación de este emocionante proyecto de viajes en Costa Rica. Su dedicación y pasión por explorar los rincones más fascinantes de nuestro país se reflejan en cada aspecto de nuestra empresa. Yorlene personifica la esencia misma de Paticas y es un honor contar con su liderazgo en este viaje hacia experiencias inolvidables.",
@@ -136,9 +199,10 @@
     "description": "Estamos comprometidos con la conciencia verde y la conservación del medio ambiente. Promovemos el turismo sostenible, respetando los ecosistemas y minimizando nuestro impacto en la naturaleza. Apoyamos prácticas que preservan la biodiversidad, colaboramos con emprendimientos locales responsables y educamos a nuestros clientes sobre la importancia de cuidar los recursos naturales. Cada uno de nuestros viajes busca generar un impacto positivo en el entorno, fomentando la protección y valoración de la riqueza natural de Costa Rica.",
     "title": "Enfoque verde"
   },
+  "gallery": "Galería",
   "headers": [
     {
-      "name": "Tours",
+      "name": "Tours de varios días",
       "link": "/categories"
     },
     {
@@ -152,8 +216,13 @@
     {
       "name": "Contáctenos",
       "link": "/contact"
+    },
+    {
+      "name": "Tours de un día",
+      "link": "/one-day-tours"
     }
   ],
+  "hoursAprox": "horas aprox.",
   "includes": "Incluye",
   "investment": "Ver fechas y precios",
   "itinerary": "Itinerario",
@@ -161,11 +230,13 @@
   "kids": "Niños",
   "lastName": "Apellido",
   "mission": {
-    "description": "Ofrecer tours privados y de lujo personalizados según las preferencias de cada cliente, bajo los más altos estándares de calidad, sostenibilidad e impacto social positivo. Impulsamos el turismo nacional apoyando negocios locales y emprendimientos rurales.",
+    "description": "Crear experiencias de viaje excepcionales que combinan comodidad, autenticidad y propósito, colaborando con los mejores proveedores locales de Costa Rica para que cada viaje enriquezca al viajero, impulse a las comunidades y proteja la naturaleza.",
     "title": "Nuestra Misión"
   },
   "mission&Vision": "Misión and Visión",
   "moreThanFamily": "Somos más que una familia",
+  "moreThan": "más que",
+  "multiDayTourTitle": "Tours de varios días",
   "name": "Nombre",
   "newsletter": {
     "description": "Si le gustaria esta al día con opciones de giras, tips de viajes y más no dude en suscribirse",
@@ -181,11 +252,517 @@
     "title": "Not available"
   },
   "noTaxes": "Sin impuestos adicionales ni tarifas de reserva",
+  "oneDayTour": {
+    "title": "Tours de un día",
+    "description": "Vive lo mejor de Costa Rica en un solo día con nuestros exclusivos tours privados de lujo—una experiencia todo incluido que combina naturaleza, cultura y confort.",
+    "birdwatching": {
+      "shortTitle": "Avistamiento de Aves",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/LR1jz",
+      "about": "Descubra el Parque Nacional Corcovado, uno de los lugares con mayor biodiversidad del planeta, ideal para los amantes de la fotografía de vida silvestre. Ubicado en la Península de Osa, este paraíso natural representa el 2.5% de la flora y fauna mundial, con selvas tropicales, playas vírgenes y cascadas impresionantes.\nCapture imágenes únicas de perezosos, dantas, tucanes y felinos como pumas y ocelotes en su hábitat natural. Reconocido por National Geographic como “el lugar más intenso del planeta en términos de biodiversidad,” Corcovado ofrece actividades como recorridos en lancha, avistamiento de ballenas y delfines, y caminatas nocturnas.",
+      "daysAndNights": "",
+      "description": "",
+      "includes": [
+        "Desayuno",
+        "Almuerzo",
+        "Transporte privado desde San José",
+        "Visita guiada a un sitio activo de anidación del quetzal",
+        "Entrada a un jardín escénico de colibríes",
+        "Agua embotellada y refrigerio de fruta fresca",
+        "Fotos profesionales y videos con dron"
+      ],
+      "itinerary": [
+        {
+          "description": "Ofrecemos recogida en hoteles o ubicaciones dentro del Gran Área Metropolitana (San José, Heredia y Alajuela). Si estás fuera de estas zonas, coordinamos un punto de encuentro conveniente. Las recogidas se realizan entre las 3:30 y 4:00 a.m., y confirmamos la hora exacta por WhatsApp o correo electrónico dos días antes del tour. Por favor, indica tu hospedaje al hacer la reserva y está listo/a con 10 minutos de anticipación.",
+          "title": "Recogida y Logística"
+        },
+        {
+          "description": "Tu día comienza con transporte privado desde San José hacia el corazón del bosque nuboso de Costa Rica. Mientras asciendes por las montañas y disfrutas del aire fresco, contempla los paisajes rodeados de naturaleza exuberante antes de llegar a una finca local para un desayuno tradicional costarricense.\n2 horas",
+          "title": "Bosque Nuboso"
+        },
+        {
+          "description": "Acompañado por un guía experto en aves, visitarás un sitio de anidación activo del Quetzal Resplandeciente, una de las aves más icónicas y elusivas del mundo. Conocerás su comportamiento, ecología y significado cultural mientras los observas en su hábitat natural. Se proporcionan binoculares para una mejor experiencia.\n3 horas",
+          "title": "Nido de Quetzal"
+        },
+        {
+          "description": "Después, entrarás en un vibrante jardín de colibríes donde docenas de especies revolotean a solo centímetros de ti. Esta experiencia mágica ofrece oportunidades únicas para la fotografía, la relajación y la conexión con la biodiversidad de Costa Rica. Aquí disfrutarás de un almuerzo tradicional acompañado de frutas frescas, antes de emprender el regreso a San José.2 horas",
+          "title": "Jardín de Colibríes & Almuerzo"
+        }
+      ],
+      "places": [
+        ""
+      ],
+      "title": "Tour Privado de Avistamiento de Aves: Quetzales y Colibríes – Desde San José",
+      "initDate": "Octubre",
+      "endDate": "Mayo",
+      "note": "Este tour opera los 7 días de la semana, Reserva antelación para asegurar tu lugar "
+    },
+    "blueFalls": {
+      "shortTitle": "Tour Privado a Blue Falls",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/vzyvM",
+      "about": "Sal de lo típico y explora una de las verdaderas joyas ocultas de Costa Rica. Esta aventura privada y todo incluido te lleva al corazón del bosque nuboso para descubrir las impresionantes Blue Falls — una serie de cascadas de agua cristalina rodeadas de naturaleza intacta. Camina por la selva, nada en pozas turquesa y descubre rincones secretos que solo los locales conocen. Perfecto para viajeros que buscan serenidad, autenticidad y una cara de Costa Rica que pocos llegan a conocer.",
+      "daysAndNights": "",
+      "description": "",
+      "includes": [
+        "Desayuno",
+        "Almuerzo",
+        "Transporte privado desde San José",
+        "Caminata guiada de 7 km (4.5 millas) por cascadas en el bosque nuboso",
+        "Visita y parada para fotos en la Catarata La Paz",
+        "Agua embotellada y refrigerio de fruta fresca",
+        "Tiempo para nadar en las pozas naturales de Blue Falls",
+        "Botella de agua y snack de frutas frescas durante el tour",
+        "Fotografías profesionales y videos con dron"
+      ],
+      "itinerary": [
+        {
+          "description": "Ofrecemos recogida en cualquier hotel o dirección dentro del Gran Área Metropolitana (San José, Heredia y Alajuela). Si estás fuera de estas zonas, coordinamos un punto de encuentro cercano. Las salidas se programan entre 6:00 a.m. y 7:00 a.m., y confirmamos la hora exacta por WhatsApp o correo electrónico dos días antes del tour. Por favor, incluye los datos de tu hospedaje al reservar y prepárate con 10 minutos de anticipación.",
+          "title": "Recogida y Logística"
+        },
+        {
+          "description": "Una exuberante región de bosque nuboso reconocida por sus impresionantes cataratas, profundos cañones y vibrante vegetación. Los viajeros disfrutarán de un recorrido panorámico por las montañas, observando la vida rural costarricense antes de llegar al punto de inicio del sendero hacia Blue Falls.\n\nAquí emprenderán una caminata moderada de 7 km (4.3 millas) a través del bosque nuboso prístino, cruzando puentes colgantes y descubriendo ocho cataratas escondidas con pozas de agua cristalina color azul, perfectas para nadar y tomar fotografías. La zona ofrece miradores panorámicos, rica biodiversidad y una escapada tranquila en medio de la naturaleza.\n5 horas",
+          "title": "Bajos del Toro"
+        },
+        {
+          "description": "La Catarata La Paz es una de las más icónicas y fotografiadas de Costa Rica, rodeada por un frondoso bosque nuboso y con una caída de 37 metros (120 pies) hacia un pintoresco cañón. Durante el recorrido haremos una breve parada en un mirador para apreciar su imponente belleza y capturar fotos memorables como parte de esta aventura.\n20 minutos",
+          "title": "Catarata La Paz"
+        }
+      ],
+      "places": [
+        ""
+      ],
+      "title": "Tour Privado a Blue Falls desde San José – Escapada a Cascadas Escondidas",
+      "initDate": "Enero",
+      "endDate": "Diciembre",
+      "note": "Este tour opera los 7 días de la semana, Reserva antelación para asegurar tu lugar "
+    },
+    "dinoLand": {
+      "shortTitle": "Dinoland",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/2jlYj",
+      "about": "Escapa de la ciudad y explora un tesoro escondido que pocos turistas conocen. Visita Dinoland, un parque temático jurásico con dinosaurios a escala real y el tobogán seco más grande de Centroamérica. Luego disfruta de vistas panorámicas desde el Mirador Las Alas y contempla la fuerza de la catarata del Río Agrio. Una aventura privada, todo incluido, ideal para familias y viajeros curiosos que desean experimentar Costa Rica como un local.",
+      "daysAndNights": "",
+      "description": "",
+      "includes": [
+        "Desayuno",
+        "Almuerzo",
+        "Transporte privado desde San José",
+        "Entrada al parque temático Dinoland",
+        "Acceso al tobogán seco más grande de Centroamérica",
+        "Parada escénica en el Mirador Las Alas",
+        "Visita guiada a la catarata del Río Agrio",
+        "Agua embotellada y refrigerio de frutas frescas",
+        "Fotos profesionales y videos con dron"
+      ],
+      "itinerary": [
+        {
+          "description": "Ofrecemos recogida en hoteles o ubicaciones dentro del Gran Área Metropolitana (San José, Heredia y Alajuela). Si estás fuera de estas zonas, coordinamos un punto de encuentro conveniente. Las recogidas se realizan entre las 6:30 y 7:30 a.m., y confirmamos la hora exacta por WhatsApp o correo electrónico dos días antes del tour. Por favor, indica tu hospedaje al hacer la reserva y está listo/a con 10 minutos de anticipación.",
+          "title": "Recogida y Logística"
+        },
+        {
+          "description": "Comenzaremos en Dino Land, un parque temático jurásico que cuenta con más de 25 dinosaurios animatrónicos de tamaño real que se mueven y rugen, creando una experiencia prehistórica inmersiva.\n\nLuego visitaremos la impresionante Catarata Río Agrio, famosa por sus aguas ácidas debido a los minerales volcánicos provenientes del cercano Volcán Poás. Su bajo pH le da al río su particular nombre y carácter “agrio”.\n\nContinuaremos hacia el mirador Las Alas, donde disfrutaremos de vistas panorámicas espectaculares, y para cerrar con broche de oro, vivirás la emoción del tobogán seco más grande de Centroamérica, una experiencia divertida y única para terminar el día.\n4 horas",
+          "title": "Catarata Río Agrio"
+        },
+        {
+          "description": "De camino, haremos una breve parada en la Catarata La Paz para admirar su belleza, tomar fotografías y aprovechar la oportunidad de comprar productos locales.\n15 minutos",
+          "title": "Catarata La Paz"
+        }
+      ],
+      "places": [
+        ""
+      ],
+      "title": "Aventura Jurásica Privada – Catarata, Dinoland y Tobogán desde San José",
+      "initDate": "Enero",
+      "endDate": "Diciembre",
+      "note": "Nuestro servicio opera los siete días de la semana."
+    },
+    "arenalLake": {
+      "shortTitle": "Lago Arenal",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/rle4W",
+      "about": "Navega por el impresionante Lago Arenal en un tour privado y todo incluido, con vistas inigualables al majestuoso Volcán Arenal. Vive una experiencia única que combina aventura, naturaleza y cultura local. Comienza el día con una tranquila sesión de kayak o paddle board sobre aguas serenas, visita un encantador café rural con vista a una cascada y conoce las raíces culturales de la región. Este tour es ideal para quienes buscan una escapada auténtica, cómoda y personalizada en medio de la belleza natural de Costa Rica.",
+      "daysAndNights": "",
+      "description": "",
+      "includes": [
+        "Desayuno",
+        "Almuerzo",
+        "Transporte privado desde San José",
+        "Tour privado en kayak o stand up paddle board por el Lago Arenal",
+        "Equipos completos: kayaks, tablas SUP, chalecos salvavidas, bolsas secas",
+        "Parada para fotos en la famosa Catarata La Paz",
+        "Café en un pintoresco restaurante con vista a la cascada",
+        "Agua embotellada y snack de frutas frescas",
+        "Fotos profesionales y videos con dron disponibles"
+      ],
+      "itinerary": [
+        {
+          "description": "Ofrecemos recogida en cualquier hotel o dirección dentro del Gran Área Metropolitana (San José, Heredia y Alajuela). Si estás fuera de estas zonas, coordinamos un punto de encuentro cercano. Las salidas se programan entre 5:30 a.m. y 6:30 a.m., y confirmamos la hora exacta por WhatsApp o correo electrónico dos días antes del tour. Por favor, incluye los datos de tu hospedaje al reservar y prepárate con 10 minutos de anticipación.",
+          "title": "Recogida y Logística"
+        },
+        {
+          "description": "En el Lago Arenal, disfrutarás de una experiencia privada de kayak o paddle board en aguas tranquilas rodeadas de exuberante selva tropical. Este es el lago artificial más grande de Costa Rica, creado para la generación hidroeléctrica. Tu guía certificado compartirá la historia del lago y del antiguo pueblo mientras remas. \n\nExplorarás rincones escondidos, observarás fauna silvestre y vivirás la tranquilidad del entorno a tu propio ritmo, haciendo de esta una aventura relajante y enriquecedora para todos los niveles de experiencia.\n3 horas",
+          "title": "Lago Arenal"
+        },
+        {
+          "description": "En la Catarata La Paz, haremos una breve parada para admirar y fotografiar esta icónica cascada ubicada en las tierras altas centrales de Costa Rica, rodeada de frondoso bosque nuboso, antes de continuar el recorrido.\n15 minutos",
+          "title": "Catarata La Paz"
+        },
+        {
+          "description": "Realizaremos una parada adicional en un café local en las tierras altas centrales, donde podremos disfrutar de un fresco café costarricense mientras contemplamos la vista de una cascada cercana y del bosque que la rodea, antes de regresar a San José.\n30 minutos",
+          "title": "Vara Blanca"
+        }
+      ],
+      "places": [
+        ""
+      ],
+      "title": "Tour Privado en Kayak o Paddle Board en el Lago Arenal – Todo Incluido desde San José",
+      "initDate": "Enero",
+      "endDate": "Diciembre",
+      "note": "Nuestro servicio opera los siete días de la semana."
+    },
+    "manuelAntonio": {
+      "shortTitle": "Parque Nacional Manuel Antonio",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/wa7dN",
+      "about": "Descubre senderos escénicos, miradores impresionantes y playas de arena blanca en un recorrido privado a Manuel Antonio. Con un guía dedicado a tu lado, podrás observar monos, perezosos y una vibrante vida silvestre, mientras viajas con comodidad y apoyas a las comunidades locales en cada paso de la experiencia.",
+      "daysAndNights": "",
+      "description": "",
+      "includes": [
+        "Desayuno",
+        "Almuerzo",
+        "Transporte privado desde San José",
+        "Entrada al Parque Nacional Manuel Antonio",
+        "Tiempo libre en Playa Espadilla Norte (playa pública fuera del parque)",
+        "Botella de agua y snack de frutas frescas",
+        "Fotografías profesionales y videos con dron"
+      ],
+      "itinerary": [
+        {
+          "description": "Ofrecemos recogida en cualquier hotel o dirección dentro del Gran Área Metropolitana (San José, Heredia y Alajuela). Si estás fuera de estas zonas, coordinamos un punto de encuentro cercano. Las salidas se programan entre 5:00 a.m. y 6:00 a.m., y confirmamos la hora exacta por WhatsApp o correo electrónico dos días antes del tour. Por favor, incluye los datos de tu hospedaje al reservar y prepárate con 10 minutos de anticipación.",
+          "title": "Recogida y Logística"
+        },
+        {
+          "description": "Tu guía privado y certificado en naturaleza te acompañará desde el momento en que seas recogido en tu hotel, compartiendo información sobre los paisajes y la vida silvestre de Costa Rica durante el recorrido panorámico hacia Manuel Antonio.\n\nAl llegar al parque nacional, tu guía te llevará en una caminata personalizada por el bosque lluvioso, señalando perezosos, monos, iguanas, tucanes y mucho más. Después del recorrido guiado, tendrás tiempo libre para disfrutar de las hermosas playas de arena blanca dentro del parque.\n3 horas",
+          "title": "Parque Nacional Manuel Antonio"
+        },
+        {
+          "description": "Después de explorar el parque nacional, disfruta de aproximadamente dos horas de tiempo libre en Playa Espadilla Norte, una playa pública escénica justo afuera de la entrada del parque.\n\nPodrás relajarte en la suave arena, nadar en el Océano Pacífico o almorzar en uno de los restaurantes locales frente a la playa. Tu guía estará disponible para asistirte o hacer recomendaciones, pero esta parte del tour es a tu propio ritmo, perfecta para descansar antes de regresar a San José.\n2 horas",
+          "title": "Playa Espadilla Norte"
+        },
+        {
+          "description": "Haremos una breve parada en el famoso Puente de Tárcoles para observar cocodrilos americanos desde arriba mientras descansan o nadan en el río. El Río Tárcoles alberga una de las poblaciones más grandes de cocodrilos americanos en el mundo — ¡algunos alcanzan más de 5 metros de largo!\n40 minutos",
+          "title": "Puente de Tárcoles"
+        }
+      ],
+      "places": [
+        ""
+      ],
+      "title": "Tour Privado al Parque Nacional Manuel Antonio desde San José",
+      "initDate": "Enero",
+      "endDate": "Diciembre",
+      "note": "Este tour opera los 7 días de la semana. Reserva con antelación para asegurar tu lugar."
+    },
+    "poasVolcano": {
+      "shortTitle": "Volcán Poás",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/Zyd1l",
+      "about": "Escapa de las multitudes con este tour privado y todo incluido al Volcán Poás y a una finca familiar de fresas en las tierras altas. Explora el cráter y la Laguna Botos junto a un guía personal, luego recolecta tus propias fresas y disfruta de una cata artesanal con vino, sangría, rompope y delicias locales. Esta experiencia apoya directamente a pequeños negocios rurales y ofrece una forma auténtica y significativa de conectar con Costa Rica, con atención personalizada, comidas deliciosas y transporte privado incluido.",
+      "daysAndNights": "",
+      "description": "",
+      "includes": [
+        "Desayuno",
+        "Almuerzo",
+        "Transporte privado desde San José",
+        "Entrada al Parque Nacional Volcán Poás",
+        "Visita guiada al cráter principal y la Laguna Botos",
+        "Tour guiado en una finca de fresas",
+        "Recolección de fresas (½ kilo por persona incluido)",
+        "Degustación de productos artesanales de fresa (vino, sangría y rompope)",
+        "Parada breve en la Catarata La Paz",
+        "Agua embotellada y snack de frutas frescas",
+        "Fotos profesionales y videos con dron"
+      ],
+      "itinerary": [
+        {
+          "description": "Ofrecemos recogida en cualquier hotel o dirección dentro del Gran Área Metropolitana (San José, Heredia y Alajuela). Si estás fuera de estas zonas, coordinamos un punto de encuentro cercano. Las salidas se programan entre 6:00 a.m. y 7:00 a.m., y confirmamos la hora exacta por WhatsApp o correo electrónico dos días antes del tour. Por favor, incluye los datos de tu hospedaje al reservar y prepárate con 10 minutos de anticipación.",
+          "title": "Recogida y Logística"
+        },
+        {
+          "description": "Al llegar al Parque Nacional Volcán Poás, tu guía privado te llevará por un sendero escénico y fácil (300 metros) a través del bosque nuboso hasta el mirador principal del cráter. Durante el recorrido aprenderás sobre el ecosistema volcánico, la flora local y la historia geológica del parque.\n\nEn el mirador, estarás frente a uno de los cráteres activos más grandes del mundo, a menudo emanando vapores volcánicos. En los días despejados, la vista es espectacular: perfecta para fotos y un recuerdo inolvidable en la naturaleza. Tu guía también explicará la actividad volcánica, los esfuerzos de conservación y la importancia cultural de este volcán.\n1 hora",
+          "title": "Parque Nacional Volcán Poás"
+        },
+        {
+          "description": "Después de visitar el cráter principal, continuarás por un sendero panorámico entre el bosque nuboso hasta llegar a la Laguna Botos, un antiguo cráter volcánico extinto lleno de agua de lluvia color turquesa. Rodeada de exuberante vegetación y fresca neblina, este sitio ofrece un contraste sereno frente al cráter activo.",
+          "title": "Laguna Botos – Poás"
+        },
+        {
+          "description": "¡Prepárate para una dulce experiencia rural! Serás recibido con un batido fresco de fresa y un recorrido guiado por un agricultor local que explicará el proceso de producción.\n\nCaminarás por los campos de fresas, con más de 35,000 plantas, y podrás recolectar tus propias fresas — medio kilo por persona incluido. No te pierdas la fresa gigante, un punto divertido para fotos.\n\nAdemás, disfrutarás degustaciones de productos derivados de la fresa, como vino, sangría, rompope, y fresas frescas con leche condensada o chocolate, un favorito local. La visita guiada dura aproximadamente 1 hora, pero puedes quedarte más tiempo para relajarte y disfrutar del ambiente rural. Esta experiencia apoya a familias locales y ofrece un auténtico sabor del campo costarricense.\n1 hora",
+          "title": "Poasito – Finca de Fresas"
+        },
+        {
+          "description": "De regreso, haremos una parada rápida en la Catarata La Paz, una de las cascadas más icónicas de Costa Rica. Tendrás tiempo para tomar fotografías desde el mirador y recorrer un pequeño mercado local donde podrás adquirir productos regionales y recuerdos.\n\nEs una parada breve pero refrescante, ideal para capturar memorias y apoyar a artesanos locales.\n20 minutos",
+          "title": "Catarata La Paz"
+        }
+      ],
+      "places": [
+        ""
+      ],
+      "title": "Tour Privado al Volcán Poás con Cosecha y Degustación de Fresas Locales",
+      "initDate": "Enero",
+      "endDate": "Diciembre",
+      "note": "Este tour opera los 7 días de la semana. Reserva con antelación para asegurar tu lugar."
+    },
+    "caribbeanTour": {
+      "shortTitle": "Caribe Sur",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/zlqYw",
+      "about": "Descubre la vibrante cultura caribeña de Costa Rica en este tour privado todo incluido. Desde la música y la danza hasta la deliciosa gastronomía, sumérgete en la rica herencia afrocaribeña de la región.Vive la esencia de la costa caribeña de Costa Rica en un tour privado lleno de color, ritmo y tradición. Descubre la energía vibrante de Puerto Viejo, disfruta de la exquisita gastronomía afrocaribeña y explora la exuberante naturaleza de Manzanillo de la mano de un guía local. Este tour todo incluido te ofrece mucho más que sol y playa: es una inmersión cultural auténtica que apoya a familias locales y te invita a sentir el alma del Caribe en cada paso, cada sabor y cada paisaje.",
+      "daysAndNights": "",
+      "description": "",
+      "includes": [
+        "Desayuno",
+        "Almuerzo",
+        "Transporte privado desde San José",
+        "Visita al Refugio de Vida Silvestre Gandoca-Manzanillo (entrada incluida)",
+        "Parada en un mirador escénico en Manzanillo",
+        "Tiempo libre para disfrutar la playa o comprar recuerdos en Puerto Viejo",
+        "Agua embotellada y refrigerio de fruta fresca",
+        "Fotos profesionales y videos con dron"
+      ],
+      "itinerary": [
+        {
+          "description": "Ofrecemos recogida en hoteles o ubicaciones dentro del Gran Área Metropolitana (San José, Heredia y Alajuela). Si estás fuera de estas zonas, coordinamos un punto de encuentro conveniente. Las recogidas se realizan entre las 4:00 y 5:00 a.m., y confirmamos la hora exacta por WhatsApp o correo electrónico dos días antes del tour. Por favor, indica tu hospedaje al hacer la reserva y está listo/a con 10 minutos de anticipación.",
+          "title": "Recogida y Logística"
+        },
+        {
+          "description": "Los viajeros visitarán el Refugio de Vida Silvestre Manzanillo, conocido por sus hermosas playas de arena blanca, su exuberante selva costera y la vibrante fauna caribeña. Caminarás por playas bordeadas de palmeras, recorrerás senderos costeros fáciles donde podrás observar perezosos, monos aulladores, aves coloridas y plantas tropicales, además de nadar en el cálido mar Caribe. Es el lugar perfecto para relajarse, disfrutar de la naturaleza y experimentar el auténtico ambiente caribeño de Costa Rica.\n4 horas",
+          "title": "Manzanillo"
+        },
+        {
+          "description": "En el Refugio Gandoca-Manzanillo, los viajeros disfrutarán de una caminata ligera por la selva costera, que conduce a un mirador escondido con vistas impresionantes de la costa caribeña. Esta parada se centra en contemplar la belleza del océano desde lo alto mientras escuchas los sonidos del bosque y sientes la brisa marina. Es una oportunidad única para experimentar el Caribe desde otra perspectiva, ideal para la fotografía y un momento tranquilo de conexión con la naturaleza.\n30 minutos",
+          "title": "Refugio de Vida Silvestre Gandoca-Manzanillo"
+        },
+        {
+          "description": "En Puerto Viejo, los viajeros disfrutarán de un recorrido por la ciudad caribeña, explorando sus coloridas calles, tiendas locales y el ambiente relajado de este pueblo playero. Tendrás la oportunidad de probar platos tradicionales caribeños, ricos en sabores y especias locales. Durante tu tiempo libre, podrás visitar la playa cercana para nadar o simplemente pasear por el pueblo, descubriendo artesanías y recuerdos locales. Esta parada combina cultura, gastronomía y el auténtico espíritu del Caribe costarricense.\n2 horas",
+          "title": "Puerto Viejo de Talamanca"
+        },
+        {
+          "description": "En el camino hacia el Caribe, haremos una breve parada cerca del Túnel Zurquí, en las montañas a las afueras de San José. Este alto ofrece la oportunidad de estirar las piernas, disfrutar del aire fresco de la montaña y contemplar la exuberante vegetación del área del Parque Nacional Braulio Carrillo antes de continuar el viaje hacia la costa.\n15 minutos",
+          "title": "Cerro Zurquí"
+        }
+      ],
+      "places": [
+        ""
+      ],
+      "title": "Tour Privado al Caribe Sur: Puerto Viejo y Manzanillo–Todo Incluido desde San José",
+      "initDate": "Enero",
+      "endDate": "Diciembre",
+      "note": "Este tour opera los 7 días de la semana. Reserva con antelación para asegurar tu lugar."
+    },
+    "queseraBeach": {
+      "shortTitle": "Playa Quesera",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/XWDXg",
+      "about": "Descubre uno de los secretos mejor guardados de Costa Rica en esta aventura privada y todo incluido hacia Playa Quesera — un paraíso escondido de aguas turquesa y arena blanca, conocido solo por locales. Cruza el Golfo de Nicoya en ferry y bote, explora el exuberante Refugio de Vida Silvestre Curú y disfruta de sabores auténticos de la costa durante el camino. Esta experiencia combina belleza natural, inmersión cultural y servicio personalizado para un día de playa verdaderamente exclusivo — lejos de las multitudes y cerca del verdadero espíritu de Costa Rica.",
+      "daysAndNights": "",
+      "description": "",
+      "includes": [
+        "Desayuno",
+        "Almuerzo",
+        "Transporte privado desde San José",
+        "Entrada al Refugio de Vida Silvestre Curú",
+        "Acceso a Playa Quesera",
+        "Traslado privado en bote hacia y desde Playa Quesera",
+        "Boletos de ferry para cruzar el Golfo de Nicoya",
+        "Tiempo para disfrutar del atardecer en Puntarenas antes del regreso",
+        "Botella de agua y snack de frutas frescas",
+        "Fotografías profesionales y videos con dron"
+      ],
+      "itinerary": [
+        {
+          "description": "Ofrecemos recogida en cualquier hotel o dirección dentro del Gran Área Metropolitana (San José, Heredia y Alajuela). Si estás fuera de estas zonas, coordinamos un punto de encuentro cercano. Las salidas se programan entre 4:00 a.m. y 5:00 a.m., y confirmamos la hora exacta por WhatsApp o correo electrónico dos días antes del tour. Por favor, incluye los datos de tu hospedaje al reservar y prepárate con 10 minutos de anticipación.",
+          "title": "Recogida y Logística"
+        },
+        {
+          "description": "En el Refugio de Vida Silvestre Curú, los viajeros podrán realizar una caminata ligera opcional por los senderos del bosque tropical seco, antes o después de disfrutar de la playa en Playa Quesera. Este refugio alberga gran variedad de fauna, incluyendo monos cara blanca, monos aulladores, mapaches, pizotes, venados, iguanas y coloridas aves tropicales. Es una excelente oportunidad para conectar con la naturaleza de Costa Rica, aprender sobre el ecosistema local y observar animales en su hábitat natural, rodeados por los sonidos del bosque y del mar.\n1 hora",
+          "title": "Refugio Nacional de Vida Silvestre Curú"
+        },
+        {
+          "description": "En Playa Quesera, los viajeros descubrirán una playa escondida de arena blanca y aguas cristalinas color turquesa, rodeada de naturaleza exuberante y con olas suaves, ideal para nadar y relajarse. Esta playa exclusiva, accesible únicamente por un corto paseo en bote, ofrece una escapada tranquila lejos de las multitudes. Podrás caminar por la orilla, nadar, tomar hermosas fotos o simplemente disfrutar de la atmósfera serena de una de las playas más hermosas y apartadas de Costa Rica.\n 4 horas",
+          "title": "Playa Quesera"
+        },
+        {
+          "description": "Los viajeros llegarán al Puerto de Puntarenas para abordar el ferry que cruza el Golfo de Nicoya. Durante el trayecto en ferry, podrás salir a la cubierta para disfrutar de la fresca brisa marina, las vistas panorámicas de las islas circundantes y las tranquilas aguas del golfo. Es una parte relajante y pintoresca del recorrido, perfecta para tomar fotografías y disfrutar de un café costarricense o un refrigerio a bordo.\n2 horas",
+          "title": "Puntarenas"
+        }
+      ],
+      "places": [
+        ""
+      ],
+      "title": "Tour Privado a Playa Quesera – Todo Incluido desde San José",
+      "initDate": "Enero",
+      "endDate": "Diciembre",
+      "note": "Este tour opera los 7 días de la semana. Reserva con antelación para asegurar tu lugar."
+    },
+    "sarchiCity": {
+      "shortTitle": "Tour Privado a Sarchí",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/0b3KX",
+      "about": "Adéntrate en la capital artesanal de Costa Rica y descubre el colorido pueblo de Sarchí, cuna de carretas pintadas a mano y de generaciones de talentosos artesanos de la madera. Visita la histórica fábrica de carretas, admira la carreta más grande del mundo, degusta comida tradicional costarricense y aprende cómo los artistas locales mantienen viva la cultura a través del color, la creatividad y el trabajo en comunidad.",
+      "daysAndNights": "",
+      "description": "",
+      "includes": [
+        "Desayuno",
+        "Almuerzo",
+        "Transporte privado desde San José",
+        "Tour por la ciudad de Sarchí",
+        "Visita a la fábrica de carretas con demostraciones en vivo de los artesanos",
+        "Parada en la carreta más grande del mundo",
+        "Agua embotellada y refrigerio de frutas frescas",
+        "Fotos profesionales y videos con dron"
+      ],
+      "itinerary": [
+        {
+          "description": "Ofrecemos recogida en hoteles o ubicaciones dentro del Gran Área Metropolitana (San José, Heredia y Alajuela). Si estás fuera de estas zonas, coordinamos un punto de encuentro conveniente. Las recogidas se realizan entre las 7:00 y 7:30 a.m., y confirmamos la hora exacta por WhatsApp o correo electrónico dos días antes del tour. Por favor, indica tu hospedaje al hacer la reserva y está listo/a con 10 minutos de anticipación.",
+          "title": "Recogida y Logística"
+        },
+        {
+          "description": "Adéntrate en la capital artesanal de Costa Rica y explora el vibrante pueblo de Sarchí, hogar de las tradicionales carretas pintadas a mano y de generaciones de talentosos ebanistas.\n\nVisitarás la histórica fábrica de carretas, admirarás la carreta más grande del mundo, degustarás comida típica costarricense y aprenderás cómo los artesanos locales mantienen viva la cultura a través del color, la artesanía y la comunidad.\n3 horas",
+          "title": "Sarchí"
+        }
+      ],
+      "places": [
+        ""
+      ],
+      "title": "Tour Privado a Sarchí – Cultura Artesanal desde San José",
+      "initDate": "Enero",
+      "endDate": "Diciembre",
+      "note": "Este tour opera los 7 días de la semana. Reserva con antelación para asegurar tu lugar."
+    },
+    "santaTeresaSurf": {
+      "shortTitle": "Surf en Santa Teresa",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/yo0pe",
+      "about": "Siente la energía del Pacífico en cada ola con esta experiencia privada de surf en Santa Teresa. Aprende (o mejora) con instructores locales en una de las playas más icónicas de Costa Rica. Conecta con la vibra relajada del lugar, apoya proyectos comunitarios y disfruta paisajes que solo el mar puede regalar. Surf, sol y alma pura — todo en un solo día.",
+      "daysAndNights": "",
+      "description": "",
+      "includes": [
+        "Desayuno",
+        "Almuerzo",
+        "Transporte privado desde San José",
+        "Boleto de ferry ida y vuelta a la Península de Nicoya",
+        "Clase de surf de 2 horas con instructores certificados y bilingües",
+        "Tabla de surf y todo el equipo necesario",
+        "Agua embotellada y refrigerio de frutas frescas",
+        "Tiempo libre para explorar Santa Teresa y caminata opcional al atardecer",
+        "Fotos profesionales y videos con dron"
+      ],
+      "itinerary": [
+        {
+          "description": "Ofrecemos recogida en hoteles o ubicaciones dentro del Gran Área Metropolitana (San José, Heredia y Alajuela). Si estás fuera de estas zonas, coordinamos un punto de encuentro conveniente. Las recogidas se realizan entre las 3:30 y 4:00 a.m., y confirmamos la hora exacta por WhatsApp o correo electrónico dos días antes del tour. Por favor, indica tu hospedaje al hacer la reserva y está listo/a con 10 minutos de anticipación.",
+          "title": "Recogida y Logística"
+        },
+        {
+          "description": "Los viajeros llegarán a Playa Santa Teresa, una de las playas más famosas de Costa Rica para practicar surf. Aquí, instructores certificados y bilingües impartirán una clase de surf de 2 horas, adaptada al nivel de cada participante.\n\nDespués de la lección, los visitantes podrán disfrutar de tiempo libre para relajarse en la playa de arena blanca, nadar en el océano o explorar el ambiente del pueblo costero.\n4 horas",
+          "title": "Clases de Surf, Santa Teresa Norte, Costa Rica"
+        },
+        {
+          "description": "Si las condiciones y el tiempo lo permiten, los viajeros disfrutarán de una caminata tranquila al atardecer por las orillas de la Playa Santa Teresa. Será la ocasión perfecta para contemplar los impresionantes colores del atardecer en el Pacífico, tomar fotos inolvidables y relajarse tras un día activo de surf y exploración.\n45 minutos",
+          "title": "Santa Teresa"
+        }
+      ],
+      "places": [
+        ""
+      ],
+      "title": "Lecciones de Surf en Santa Teresa con Transporte desde San José ",
+      "initDate": "Octubre",
+      "endDate": "Mayo",
+      "note": "Este tour opera los 7 días de la semana. Reserva con antelación para asegurar tu lugar."
+    },
+    "tortugueroCanoe": {
+      "shortTitle": "Tour Privado en Canoa y Selva por Tortuguero",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/63mpj",
+      "about": "Explora los canales remotos y la selva tropical de Tortuguero en una travesía privada en canoa, navegando por aguas ricas en vida silvestre donde podrás avistar monos, tucanes, cocodrilos y mucho más. Realiza una caminata guiada al Cerro Tortuguero para disfrutar de vistas impresionantes y visita el pueblo local para conectarte con la cultura y el ritmo de vida en la jungla. Esta experiencia apoya directamente a comunidades rurales y ofrece una conexión auténtica con uno de los ecosistemas más asombrosos de Costa Rica.",
+      "daysAndNights": "",
+      "description": "",
+      "includes": [
+        "Desayuno",
+        "Almuerzo",
+        "Transporte terrestre privado desde San José",
+        "Traslado privado en bote desde La Pavona a Tortuguero",
+        "Tour por el pueblo de Tortuguero",
+        "Caminata guiada al Cerro Tortuguero (entrada incluida)",
+        "Tour privado en canoa por los canales de Tortuguero (no motorizada, silenciosa, ideal para observar fauna)",
+        "Agua embotellada y refrigerio de frutas frescas",
+        "Fotos profesionales y videos con dron"
+      ],
+      "itinerary": [
+        {
+          "description": "Ofrecemos recogida en hoteles o ubicaciones dentro del Gran Área Metropolitana (San José, Heredia y Alajuela). Si estás fuera de estas zonas, coordinamos un punto de encuentro conveniente. Las recogidas se realizan entre las 4:00 y 4:30 a.m., y confirmamos la hora exacta por WhatsApp o correo electrónico dos días antes del tour. Por favor, indica tu hospedaje al hacer la reserva y está listo/a con 10 minutos de anticipación.",
+          "title": "Recogida y Logística"
+        },
+        {
+          "description": "Tu aventura comienza con transporte privado desde San José hasta La Pavona, donde abordarás una lancha para un recorrido escénico a través de los canales que conducen a Tortuguero.\n\nAl llegar, disfrutarás de una caminata guiada por el pintoresco pueblo de Tortuguero, explorando sus coloridas calles, conociendo la cultura afrocaribeña y descubriendo la vida cotidiana en este remoto lugar. Un desayuno típico costarricense en el pueblo está incluido antes de continuar la aventura.\n3 horas",
+          "title": "Tour por el Pueblo de Tortuguero"
+        },
+        {
+          "description": "A continuación, embarcarás en un tranquilo recorrido en canoa por los canales del Parque Nacional Tortuguero. Deslízate silenciosamente sobre el agua mientras tu guía naturalista te ayuda a observar fauna silvestre como monos, perezosos, cocodrilos, tucanes y aves tropicales.\n\nEsta experiencia privada te permite conectarte profundamente con la naturaleza evitando las multitudes. Se incluye una merienda de frutas frescas durante la actividad.\n3 horas",
+          "title": "Parque Nacional Tortuguero"
+        },
+        {
+          "description": "Concluye tu aventura con una caminata corta hasta la cima del Cerro Tortuguero, el punto más alto de la región con 119 metros sobre el nivel del mar.\n\nDesde la cima, disfrutarás de vistas panorámicas del dosel del bosque lluvioso, los canales serpenteantes y el inmenso mar Caribe. Esta caminata es sencilla y apta para la mayoría de los viajeros, ofreciendo una de las mejores vistas de todo Tortuguero.\n\nAl finalizar, te espera un almuerzo local delicioso antes de tu regreso a San José.\n45 minutos",
+          "title": "Sendero Cerro Tortuguero"
+        },
+        {
+          "description": "La única manera de acceder a Tortuguero es en lancha, lo que convierte el traslado en parte de la aventura. Navegarás por canales rodeados de selva exuberante y abundante vida silvestre. Estos traslados escénicos —tanto de llegada como de salida— ofrecen una perspectiva única de la belleza natural de la región y marcan el inicio y cierre de un día inolvidable.\n2 horas",
+          "title": "Tortuguero"
+        }
+      ],
+      "places": [
+        ""
+      ],
+      "title": "Tour Privado en Canoa y Selva por Tortuguero – Todo Incluido desde San José",
+      "initDate": "Enero",
+      "endDate": "Diciembre",
+      "note": "Este tour opera los 7 días de la semana. Reserva con antelación para asegurar tu lugar."
+    },
+    "whaleWatching": {
+      "shortTitle": "Avistamiento de ballenas",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/OvEmY",
+      "about": "Vive una aventura privada por la costa pacífica de Costa Rica en busca de ballenas jorobadas, delfines y tortugas marinas en su hábitat natural. Guiado por expertos locales y respaldado por pequeños negocios comunitarios, este tour de lujo combina comodidad, conocimiento y encuentros inolvidables con la vida silvestre. Si la marea lo permite, también podrás caminar sobre la famosa formación arenosa Cola de Ballena, visible solo en marea baja. Ideal entre julio y octubre, esta experiencia ofrece una conexión profunda con la naturaleza en una de las regiones más biodiversas del país.",
+      "daysAndNights": "",
+      "description": "",
+      "includes": [
+        "Desayuno",
+        "Almuerzo",
+        "Transporte privado desde San José",
+        "Entradas al Parque Nacional Marino Ballena",
+        "Tour privado en bote de 4 horas para avistamiento de ballenas en Uvita",
+        "Visita a la formación arenosa Cola de Ballena (si el clima lo permite)",
+        "Parada en el puente del río Tárcoles para observar cocodrilos",
+        "Agua embotellada y refrigerio de frutas frescas durante el tour",
+        "Fotos profesionales y videos con dron incluidos"
+      ],
+      "itinerary": [
+        {
+          "description": "Ofrecemos recogida en hoteles o ubicaciones dentro del Gran Área Metropolitana (San José, Heredia y Alajuela). Si estás fuera de estas zonas, coordinamos un punto de encuentro conveniente. Las recogidas se realizan entre las 5:00 y 6:30 a.m., y confirmamos la hora exacta por WhatsApp o correo electrónico dos días antes del tour. Por favor, indica tu hospedaje al hacer la reserva y está listo/a con 10 minutos de anticipación.",
+          "title": "Recogida y Logística"
+        },
+        {
+          "description": "En el Parque Nacional Marino Ballena, abordarás una lancha con tu guía privado para explorar las impresionantes aguas del Pacífico sur de Costa Rica.\n\nDurante este tour de avistamiento de ballenas, buscarás ballenas jorobadas, delfines y tortugas marinas en su hábitat natural, mientras aprendes sobre los esfuerzos de conservación marina en la zona.\n\nTambién visitarás el famoso tómbolo Cola de Ballena y tendrás la oportunidad de admirar el hermoso paisaje costero y las aguas prístinas que hacen de este parque un destino imperdible en Costa Rica.\n4 horas",
+          "title": "Parque Nacional Marino Ballena"
+        },
+        {
+          "description": "En el Puente sobre el Río Tárcoles, harás una breve parada para observar a los imponentes cocodrilos americanos que descansan en las orillas del río.\n\nDesde el puente tendrás un punto de observación claro y seguro para ver a estos impresionantes reptiles en su hábitat natural, muchos de los cuales alcanzan hasta 5 metros de longitud.\n\nEs una experiencia única de vida silvestre y una oportunidad perfecta para tomar fotografías durante tu recorrido por la costa pacífica de Costa Rica.\n25 minutos",
+          "title": "Puente de Tárcoles"
+        }
+      ],
+      "places": [
+        ""
+      ],
+      "title": "Avistamiento Privado de Ballenas en Uvita y Caminata por la Cola de Ballena",
+      "initDate": "Julio",
+      "endDate": "Octubre",
+      "note": "Este tour opera los 7 días de la semana. Reserva con antelación para asegurar tu lugar."
+    }
+  },
   "orSimilar": " o similar",
   "otherExp": "Otras experiencias",
+  "overview": "Descripción general",
   "ourTours": {
     "description": "Descubre Costa Rica a través de nuestros tours privados de lujo, completamente personalizables según tu estilo de viaje. Desde destinos icónicos como Manuel Antonio, Arenal y Monteverde hasta joyas escondidas como Bajos del Toro, nuestras experiencias combinan aventura, naturaleza y cultura. Ya sea fotografía de vida silvestre, actividades de adrenalina o escapadas tranquilas en la playa, diseñamos cada recorrido especialmente para ti.",
-    "title": "Nuestros Tours",
+    "title": "Tours de varios días",
     "includesTitle": "Todos nuestros tours incluyen:",
     "includes": [
       "Traslado aeropuerto",
@@ -199,34 +776,37 @@
     ],
     "dinnerIncludes": "Desayuno, almuerzo y cena"
   },
+  "paticasEmail": "info@paticastravel.com",
   "partners": "Patrocinadores",
   "passportId": "Número de Pasaporte",
   "phoneNumber": "Número de teléfono",
+  "people": "personas",
+  "perPerson": "por persona",
   "terms&Conditions": "Términos y Condiciones",
-  "terms&ConditionsFileName": "en/TérminosYCondiciones.pdf",
+  "terms&ConditionsFileName": "es/TérminosYCondiciones.pdf",
   "pricePerKid": "Precio por niño",
   "pricePerPerson": "Precio por adulto",
   "principal": "Principal",
   "principalBanners": {
     "betweenVolcanoes": {
-      "description": "Descubra el impresionante volcan Arenal y la enorme biodiverdodad de Monteverde",
+      "description": "Descubra el impresionante volcan Arenal y la enorme biodiversidad de Monteverde.",
       "title": "Entre volcanes y naturaleza exhuberante"
     },
     "caribeanSouthCaribean": {
-      "description": "La riqueza cultural y la biodiversidad del Caribe le espera",
+      "description": "Explora playas de arena blanca y la cultura afrocaribeña en Puerto Viejo y Manzanillo, Costa Rica.",
       "title": "Descubra el Caribe Sur Costarricensen"
     },
     "fishingSport": {
-      "description": "Explore la belleza marina de Costa Rica",
-      "title": "Pesca deportiva en el Pacífico Sur y Costarricensedn"
+      "description": "Vive la pesca en altamar en Quepos e Isla del Caño y atrapa peces trofeo.",
+      "title": "Pesca deportiva en el Pacífico Sur y Costarricense"
     },
     "manuelAntonio": {
-      "description": "Playas paradisiacas y avistamiento de ballenas",
+      "description": "Disfruta de playas paradisíacas, avistamiento de ballenas en Uvita y desove de tortugas bajo la luz de la luna en Tortuguero.",
       "title": "Disfrute de Manuel Antonio y Bahia Ballena"
     },
     "wildLife": {
-      "description": "Capture la belleza natural de nuestro pais",
-      "title": "Expedición Fotográfica: Vida Silvestre en Corcovado"
+      "description": "Captura impresionantes fotografías de vida silvestre en Corcovado, uno de los lugares más biodiversos del planeta.",
+      "title": "Expedición Fotográfica de Vida Silvestre"
     }
   },
   "recentBlogs": "Nuestros mas recientes Blogs",
@@ -248,8 +828,8 @@
     "title": "Contáctenos"
   },
   "sectionOurTour": {
-    "body": "Descubre nuestros tours privados de lujo en Costa Rica: aventura, fotografía y escapadas a la playa, todos personalizables según tu estilo de viaje. Vive la biodiversidad y la cultura costarricense en paisajes naturales espectaculares.",
-    "title": "Nuestras Giras"
+    "body": "Descubre nuestros tours privados de lujo en Costa Rica — no son tours grupales, son tus tours. Vive Costa Rica a través de viajes hechos a tu medida. Ya sea aventura, fotografía de vida silvestre o escapadas tranquilas a la playa, cada tour se personaliza según tu estilo y ritmo.\n\nAl elegir nuestros tours, también apoyas a negocios y comunidades locales de alta calidad, asegurando que tu viaje tenga un impacto positivo en las personas y lugares que visitas.",
+    "title": "Tours Privados y de Lujo en Costa Rica"
   },
   "sectionReviews": {
     "body": "Lo que dicen nuestros viajeros",
@@ -270,8 +850,11 @@
   "subscribe": "Suscríbase",
   "totalPrice": "Precio total",
   "tour": "Tour",
+  "toursLabel": "Tours",
   "tours": {
     "crocodilesAndBirds": {
+      "shortTitle": "Aves y Cocodrilos",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/p_dqg969--8ecdeb45-5227-403f-9536-2ac089872cbe",
       "about": "Este tour de fotografía de vida silvestre en Costa Rica está diseñado para fotógrafos y amantes de la naturaleza, ofreciendo una inmersión única en la biodiversidad del país. Desde la selva tropical hasta el río Tárcoles, captura imágenes espectaculares de la fauna exótica costarricense en su hábitat natural.\nUbicado en Turrialba, Costa Rica, Rancho Naturalista es uno de los mejores destinos de avistamiento de aves en Centroamérica, con más de 450 especies registradas. Desde su balcón panorámico, podrás fotografiar colibríes, el Lovely Cotinga, Black-Throated Wren y otras aves raras, además de disfrutar vistas del Volcán Turrialba y la rica vida silvestre del área.\nExplora el río Tárcoles, famoso por su población de cocodrilos americanos, y descubre más de 320 especies de aves, incluyendo el jabirú, la cotinga de pico amarillo y la garza tigre. Un recorrido imprescindible para los amantes de la fotografía de naturaleza y birdwatching en Costa Rica.",
       "daysAndNights": "7 días y 6 noches",
       "description": "Adéntrate en la biodiversidad del Río Tárcoles y Rancho Naturalista, destinos ideales para fotografiar cocodrilos, garzas, espátulas rosadas, tucanes y más aves exóticas. Captura imágenes de la fauna silvestre en su hábitat natural con este tour especializado en fotografía de cocodrilos y aves en Costa Rica.",
@@ -327,6 +910,8 @@
       "title": "Taller de Fotografía de Vida Silvestre: Cocodrilos y Aves"
     },
     "ecoExplor": {
+      "shortTitle": "EcoExplora",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/p_prvng4--71782d54-f647-4569-87b4-06c21f35ae38",
       "about": "EcoExplora está diseñado para los amantes de la adrenalina que buscan vivir las aventuras al aire libre más emocionantes de Costa Rica. Disfruta del ráfting en aguas bravas en el río Pacuare, desciende impresionantes cascadas con rappel en la selva tropical y explora la exuberante vegetación de La Fortuna en una expedición en ATV. Siente la emoción al deslizarte sobre el Lago Arenal en wakeboard o paddleboard, sumérgete en las aguas cristalinas de Isla Tortuga haciendo esnórquel, y conéctate con la rica cultura costarricense con una visita a Sarchí, el pueblo artesanal más tradicional del país.",
       "daysAndNights": "9 días y 8 noches",
       "description": "¡Vive la máxima aventura en Costa Rica con snorkel en aguas cristalinas, descenso en rappel por impresionantes cascadas y wakeboard en el espectacular Lago Arenal! Tu próxima dosis de adrenalina comienza aquí.",
@@ -391,6 +976,8 @@
       "title": "EcoExplora: Rafting, ATV y Expediciones en la Selva"
     },
     "followingQuetzal": {
+      "shortTitle": "Quetzales y Zopilote Rey",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/p_84dawz--f4bba799-6e54-4835-9209-3f8dd2a709e8",
       "about": "En este tour de fotografía, lo llevaremos a través de los exuberantes bosques del Cerro La Muerte, el paraíso del quetzal, donde podrá capturar imágenes impresionantes de esta emblemática ave. Posteriormente, nos trasladaremos a Sarapiquí, un destino reconocido por su biodiversidad, donde tendrá la oportunidad de fotografiar la famosa bocaracá amarilla, la lora venenosa, la bejuquilla café, el tamagá, murciélagos blancos, tucanes y diversas especies de ranas.\nNuestra siguiente parada será en Boca Tapada, Pital, San Carlos, donde se encuentra el famoso zopilote rey. Durante esta etapa del tour, usted podrá disfrutar de un recorrido especializado en colibríes y aves, equipado con dispositivos de flash múltiple para capturar cada detalle de estas criaturas fascinantes. Además, tendrá la oportunidad de participar en un tour nocturno. Para complementar esta experiencia, le ofrecemos un emocionante paseo en bote, donde podrá avistar garzas, lagartos, monos, iguanas y tangaras, en un entorno natural y cautivador. ",
       "daysAndNights": "7 días y 6 noches",
       "description": "Captura Fotos Únicas del Majestuoso Quetzal y el Imponente Zopilote Rey. Fotografía al Quetzal en el frondoso bosque de Cerro de la Muerte y al Zopilote Rey en Boca Tapada. Únete a nuestro taller de fotografía de vida silvestre en Costa Rica y vive una experiencia inigualable en la naturaleza.",
@@ -446,7 +1033,9 @@
       "title": "Taller de Fotografía de Vida Silvestre: Quetzales y Zopilotes Rey"
     },
     "manuelAntonio": {
-      "about": "Descubre la belleza de Manuel Antonio y Uvita, dos destinos de ecoturismo en la costa sur del Pacífico de Costa Rica. Manuel Antonio, fundado en 1972, es uno de los parques más visitados y reconocido por Forbes como uno de los 12 más hermosos del mundo, con playas de arena blanca, aguas cristalinas y fauna abundante, como monos, perezosos y delfines. Uvita, parte del Parque Nacional Marino Ballena, es famosa por su formación en forma de cola de ballena y es un destino ideal para la observación de ballenas y vida marina.",
+      "shortTitle": "Manuel Antonio",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/p_qzvywn--9b5cd9b2-ce9a-4e1f-bd2a-1a172904d0c6",
+      "about": "Descubre la belleza de Manuel Antonio, dos destinos de ecoturismo en la costa sur del Pacífico de Costa Rica. Manuel Antonio, fundado en 1972, es uno de los parques más visitados y reconocido por Forbes como uno de los 12 más hermosos del mundo, con playas de arena blanca, aguas cristalinas y fauna abundante, como monos, perezosos y delfines. Uvita, parte del Parque Nacional Marino Ballena, es famosa por su formación en forma de cola de ballena y es un destino ideal para la observación de ballenas y vida marina.",
       "daysAndNights": "6 días y 5 noches",
       "description": "Explora Manuel Antonio, donde playas paradisíacas se encuentran con monos juguetones, perezosos dormilones y delfines amigables en un refugio natural de fauna tropical.",
       "includes": [
@@ -497,6 +1086,8 @@
       "title": "Manuel Antonio y Uvita"
     },
     "mostPopularInCostaRica": {
+      "shortTitle": "Top 10 Costa Rica",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/p_3v6dej--788af197-4d0e-49b4-babf-360c35abb375",
       "about": "Descubre los destinos más populares de Costa Rica con nuestro tour todo incluido de 17 días. Explora playas paradisíacas, volcanes activos, aguas termales y cataratas en la selva tropical. Visita lugares icónicos como Tortuguero, Monteverde, el Caribe y el Pacífico. Observa perezosos, tucanes, monos y más fauna silvestre, practica senderismo en parques nacionales, disfruta del ecoturismo y sumérgete en la naturaleza exuberante de Costa Rica.",
       "daysAndNights": "17 días y 16 noches",
       "description": "Descubra los destinos más populares de Costa Rica, desde playas impresionantes y volcanes activos hasta selvas exuberantes y fauna exótica. La combinación ideal de aventura y serenidad en los mejores lugares turísticos del país.",
@@ -604,6 +1195,8 @@
       "title": "Top 10 Paticas: Los Mejores Lugares para Visitar en Costa Rica"
     },
     "secretsOfCostaRica": {
+      "shortTitle": "Tesoros Escondidos de Costa Rica",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/p_zke43k--39d8a1c6-683a-48f4-8d76-b18abb95a37e",
       "about": "«Los Mejores Destinos Secretos» es una gira exclusiva que descubre la mágica y oculta esencia de esta exuberante Costa Rica. Aventúrese con nosotros y sumérjase en una experiencia única en este hermoso país centroamericano, explorando lugares misteriosos y cautivadores. Imponentes volcanes, playas vírgenes, cascadas ocultas, lagos serenos, bosques profusos y encantadores pueblitos casi desconocidos que le quitarán el aliento. «Los Mejores Destinos Secretos» es la travesía que nos llevará por paraísos poco frecuentados por turistas y que poseen una riqueza casi irreal. Únase a nosotros en un viaje que garantizamos será inolvidable y descubra la auténtica Costa Rica secreta. ",
       "daysAndNights": "8 días y 7 noches",
       "description": "Ven a explorar las joyas ocultas de Costa Rica, alejadas de las rutas turísticas tradicionales, y descubre los tesoros más auténticos y naturales del país.",
@@ -668,6 +1261,8 @@
       "title": "Las Joyas Ocultas de Costa Rica"
     },
     "southCaribean": {
+      "shortTitle": "Encanto Caribeño",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/p_wgeq6a--08ab8350-a53e-4e17-abba-c9b2fcec3906",
       "about": "Descubre el Caribe Sur de Costa Rica, un paraíso tropical de playas de arena blanca, aguas cristalinas y selvas exuberantes. Esta región, profundamente influenciada por la cultura afrocaribeña y las comunidades indígenas Bribri y Cabécar, ofrece una experiencia auténtica llena de colores vibrantes, sabores exóticos y ritmos envolventes. Explore el Parque Nacional Cahuita, conocido por su biodiversidad marina y terrestre, o relájese en las playas vírgenes de Manzanillo. Sumérjase en el ambiente relajado de Puerto Viejo, donde la cocina caribeña y los sonidos del reggae crean una atmósfera única.\nVive actividades inolvidables como la elaboración tradicional de chocolate, paseos escénicos en bote por los Canales de Tortuguero, caminatas por jardines medicinales y encuentros con tortugas marinas, monos y aves exóticas. El Caribe Sur de Costa Rica es un destino imperdible para quienes buscan naturaleza, cultura viva y aventura en un entorno auténtico y lleno de vida.",
       "daysAndNights": "7 días y 6 noches",
       "description": "Descubre playas de arena blanca y la vibrante cultura afrocaribeña de Costa Rica, donde los árboles se encuentran con el océano y la naturaleza te invita a relajarte bajo la sombra.",
@@ -727,6 +1322,8 @@
       "title": "Encanto Caribeño: Donde la selva tropical abraza el mar"
     },
     "sportFishing": {
+      "shortTitle": "Pesca Deportiva",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/p_aj8nw9--54c5b588-55e4-4c1d-a6aa-8c1a897c3e23",
       "about": "Vive la emoción de la pesca deportiva de clase mundial en Costa Rica, uno de los mejores destinos para la pesca en alta mar y el turismo sostenible. Este tour guiado te llevará a Quepos e Isla del Caño, dos de los mejores puntos de pesca del país, conocidos por su rica biodiversidad marina y paisajes impresionantes.\nQuepos es un destino de pesca reconocido, donde tendrás la oportunidad de capturar Marlín, Pez Vela, Dorado y Atún Aleta Amarilla. Ubicado cerca del Parque Nacional Manuel Antonio, combina la pesca deportiva con la belleza natural de la zona.\nLa Reserva Biológica Isla del Caño, situada cerca del Parque Nacional Corcovado, es un santuario marino repleto de vida. Además de la pesca en aguas profundas, los visitantes pueden disfrutar de snorkeling, buceo y avistamiento de ballenas en aguas cristalinas. ",
       "daysAndNights": "7 días y 6 noches",
       "description": "¡Descubre la emoción de la pesca deportiva en alta mar en Quepos e Isla del Caño y atrapa peces trofeo en el paraíso!",
@@ -783,6 +1380,8 @@
       "title": "Pesca Deportiva en el Pacífico Sur Costarricense"
     },
     "sunAndSand": {
+      "shortTitle": "Escapadas de Sol y Arena",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/p_kek45z--c0a3b736-5cad-4878-a8ad-6c46fc51af2d",
       "about": "Experimenta lo mejor de Guanacaste, donde te esperan playas impresionantes, selvas tropicales exuberantes y actividades acuáticas relajantes. Explora Tamarindo y Conchal, dos de los destinos más populares, perfectos para snorkel, paseos al atardecer y escapadas de lujo. Con más de 100 km de costa, esta región ofrece resorts de clase mundial, retiros de bienestar y paisajes impresionantes. Ya sea que busques tranquilidad y comodidad, un viaje a Guanacaste te garantiza recuerdos inolvidables y la auténtica experiencia de Pura Vida.",
       "daysAndNights": "8 días y 7 noches",
       "description": "Escápate al tranquilo paraíso de Guanacaste, Costa Rica, donde te esperan playas impresionantes, resorts de lujo y la auténtica experiencia de Pura Vida.",
@@ -842,6 +1441,8 @@
       "title": "Rutas del Sol y Arena: Retiro Relajante en el Pacífico Norte"
     },
     "tropicalTranquility": {
+      "shortTitle": "Serenidad Tropical",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/p_9bdp9r--e77eeab8-4a8c-4333-8b27-c6d869e6ee3c",
       "about": "Paz, tranquilidad y relajación: el tour “Serenidad Tropical” está diseñado para quienes buscan un viaje lleno de armonía a través de los tesoros ocultos de Costa Rica. A lo largo de ocho días, podrá disfrutar de paisajes impresionantes, escenarios únicos y majestuosos volcanes.\nAdmire la flora y fauna endémica mientras explora la belleza del océano Pacífico, con sus aguas cristalinas llenas de vida marina. Déjese envolver por la calma de las playas de arena blanca, acompañadas por suaves brisas que invitan a relajarse profundamente.\n¡Despídase del estrés y viva la serenidad en un paraíso tropical!",
       "daysAndNights": "8 days and 7 nights",
       "description": "Descubra la experiencia definitiva de relajación en Costa Rica, donde cada momento lo invita a desconectarse y renovarse.",
@@ -884,7 +1485,7 @@
           "title": "Día 5 – Río Celeste y traslado a Alajuela"
         },
         {
-          "description": "Visitaremos Sarchí, el cantón número doce de la provincia de Alajuela, anteriormente conocido como Valverde Vega, que significa “campo abierto” o “lugar para descansar”. Reconocido como el epicentro artístico de Costa Rica, Sarchí es famoso por su excepcional trabajo artesanal en muebles de madera y las emblemáticas carretas típicas costarricenses.\nAquí podrá admirar la carreta más grande del mundo, bellamente decorada con diseños ancestrales. Construida en 2006 con el objetivo de ser incluida en el Récord Guinness, esta obra representa el orgullo cultural y artístico de este encantador pueblo.",
+          "description": "Ubicada en el Golfo de Nicoya, la Isla Tortuga es famosa por sus aguas turquesas y playas de arena blanca, ideales para una experiencia oceánica tranquila y refrescante. Comenzaremos la mañana en Puntarenas, conocida como la Perla del Pacífico, donde abordaremos un catamarán rumbo a la isla. Prepárese para un día lleno de color y vida marina, con actividades como snorkel en aguas cristalinas y descanso en la playa, disfrutando de un entorno de sol, naturaleza y serenidad total.",
           "title": "Día 6 - Isla Tortuga"
         },
         {
@@ -902,6 +1503,8 @@
       "title": "Serenidad Tropical: Retiro de Relajación en el Paraíso"
     },
     "turtlesAndWhales": {
+      "shortTitle": "Anidación de Tortugas y Avistamiento de Ballenas",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/p_nekv8x--e75bfb48-fdf8-4afd-9146-797fe26fac13",
       "about": "Para los amantes de la naturaleza y la conservación, nuestro exclusivo tour “Desove de tortuga verde en Tortuguero” ofrece una oportunidad única de presenciar el desove de tortugas marinas verdes de noche en su hábitat natural. El Parque Nacional Tortuguero, famoso por su biodiversidad y paisajes impresionantes, es uno de los principales sitios de anidación de tortugas en Costa Rica.\nVive el asombroso espectáculo de estas majestuosas criaturas mientras ponen sus huevos bajo la luz de la luna. Este tour especial solo está disponible en septiembre, cuando coincide la temporada alta de desove con el mejor momento para el avistamiento de ballenas y delfines.\n¿Qué es el desove de tortuga?\nLa anidación de tortugas es un proceso natural en el que las tortugas verdes hembras salen a la playa durante la noche para depositar sus huevos en la arena. Una vez finalizado, regresan al océano, dejando sus nidos protegidos. Los machos permanecen en el mar durante todo el proceso.\nImportancia de Tortuguero\nTortuguero es un santuario reconocido a nivel mundial para el desove de la tortuga verde, protegido del desarrollo urbano y la contaminación lumínica. Estas tortugas regresan fielmente a la misma playa donde nacieron cada dos o tres años, lo que convierte a Tortuguero en un sitio clave para su conservación.\nPara proteger a las tortugas y su entorno, el parque establece las siguientes normas:\nLas fotografías, cámaras y el uso de celulares no están permitidos.\nEl contacto directo con las tortugas o sus huevos también está prohibido por las directrices del parque nacional.\nDespués de vivir la magia del desove, continuamos hacia Uvita, en la costa del Pacífico, para una experiencia inolvidable de avistamiento de ballenas.\nDurante la temporada de migración (diciembre–marzo y julio–octubre), podrás ver ballenas jorobadas, ballenas de Bryde, calderones y delfines, con una probabilidad de avistamiento del 95%.",
       "daysAndNights": "7 días y 6 noches",
       "description": "Playas paradisíacas, avistamiento de ballenas y anidación de tortugas bajo la luz de la luna",
@@ -960,6 +1563,8 @@
       "title": "Anidación de Tortugas y Avistamiento de Ballenas"
     },
     "volcanoes": {
+      "shortTitle": "Arenal y Monteverde",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/p_y8er44--86ad21d6-06e3-4411-b639-c1e58a0b7ccf",
       "about": "Explore los paisajes inolvidables de Costa Rica, donde la biodiversidad y la aventura se encuentran. Comenzamos en Monteverde, hogar del famoso Bosque Nuboso y su reserva biológica, un santuario natural con cientos de especies de aves, mamíferos, reptiles y anfibios. Este paraíso forma parte del corredor que conecta con el Parque Nacional Volcán Arenal, ideal para quienes buscan naturaleza, fotografía y vida silvestre.\nLa experiencia continúa en La Fortuna, donde el imponente Volcán Arenal ofrece un entorno perfecto para combinar cultura y aventura. Disfrutá de un tour de café y chocolate, emocionantes tirolesas entre la selva, una caminata nocturna para observar fauna, y un paseo en yate privado por el Lago Arenal con vistas panorámicas. Viví lo mejor de Costa Rica entre volcanes, bosques nubosos y vida silvestre.",
       "daysAndNights": "8 días y 7 noches",
       "description": "Explore los bosques nubosos y volcanes de Costa Rica con actividades como tirolesa, tour de café y chocolate, un recorrido privado en yate por el Lago Arenal y una aventura nocturna para observar la vida silvestre.",
@@ -1020,6 +1625,8 @@
       "title": "Arenal y Monteverde: Aventuras entre Volcanes y Bosques Nubosos"
     },
     "wildLife": {
+      "shortTitle": "Expedición Corcovado",
+      "peekLink": "https://book.peek.com/s/1ec132d2-8f86-4640-828d-6f5d0f8aaf8c/p_gqkzj5--9788033d-ee66-42d8-87c0-a0c3022f9c2b",
       "about": "Descubra el Parque Nacional Corcovado, uno de los lugares con mayor biodiversidad del planeta, ideal para los amantes de la fotografía de vida silvestre. Ubicado en la Península de Osa, este paraíso natural representa el 2.5% de la flora y fauna mundial, con selvas tropicales, playas vírgenes y cascadas impresionantes.\nCapture imágenes únicas de perezosos, dantas, tucanes y felinos como pumas y ocelotes en su hábitat natural. Reconocido por National Geographic como “el lugar más intenso del planeta en términos de biodiversidad,” Corcovado ofrece actividades como recorridos en lancha, avistamiento de ballenas y delfines, y caminatas nocturnas.",
       "daysAndNights": "8 días y 7 noches",
       "description": "Fotografiando la vida silvestre en Corcovado, uno de los lugares más biodiversos del planeta. Captura imágenes de tapires, tucanes, pumas y ocelotes. Explora selvas y playas, practica macrofotografía y visita un jardín de perezosos para una experiencia inolvidable en Costa Rica.",
@@ -1088,7 +1695,7 @@
     "title": "Nuestros valores"
   },
   "vision": {
-    "description": "Ser una agencia líder en Costa Rica, reconocida por sus experiencias exclusivas, su enfoque centrado en el cliente y su compromiso con la excelencia, la seguridad y la diversidad turística.",
+    "description": "Ser reconocidos internacionalmente como una empresa líder en viajes de alto nivel en Costa Rica, reconocida por crear experiencias auténticas que celebran la naturaleza, la cultura y la gente del país, apoyando a socios locales excepcionales y generando un impacto positivo duradero.",
     "title": "Nuestra Visión"
   },
   "weAre": "Somos Patacalientes.",
@@ -1113,5 +1720,414 @@
     "tourEndDate": "Fecha de Finalización del Tour",
     "closingMessage": "Agradecería que me indicaran los siguientes pasos para confirmar la reserva. Si necesitan información adicional, no duden en solicitarla.\nAgradezco mucho su asistencia y quedo atento(a) a su confirmación.",
     "signature": "Saludos cordiales,"
+  },
+  "routesName": {
+    "home": "Inicio",
+    "cancellationPolicy": "Política de Cancelación",
+    "categories": "Categorías",
+    "category": "Categoría",
+    "multiDayTours": "Tours de Varios Días",
+    "aboutUs": "Sobre Nosotros",
+    "contact": "Contacto",
+    "oneDayTours": "Tours de un Día",
+    "tour": "Tour",
+    "title": "Título",
+    "detailed": "Detallado",
+    "booking": "Reserva",
+    "blog": "Blog",
+    "blogs": "Blogs",
+    "faqs": "Preguntas Frecuentes",
+    "terms&conditions": "Términos y Condiciones",
+    "payment": "Métodos de Pago",
+    "privacyPolicy": "Política de Privacidad",
+    "sustainability": "Sostenibilidad"
+  },
+  "faqs": {
+    "annotation": "Viajando con Paticas",
+    "title": "Preguntas Frecuentes",
+    "description": "Al planear tu viaje a Costa Rica con Paticas Travel, es normal tener dudas sobre el clima, la moneda, qué empacar o cómo funcionan nuestros tours. Para ayudarte a preparar tu experiencia, hemos reunido las preguntas más comunes que recibimos de nuestros viajeros sobre nuestras experiencias a la medida.",
+    "categories": {
+      "costaRicaEssentials": {
+        "title": "Esenciales de Viaje en Costa Rica",
+        "questions": {
+          "1": {
+            "question": "¿Cómo es el clima en Costa Rica y cuál es la mejor época para visitar?",
+            "answer": "Costa Rica tiene dos estaciones principales: la estación seca (diciembre a abril) y la estación lluviosa (mayo a noviembre). La estación seca es ideal para disfrutar del sol y de actividades al aire libre, pero aun así, siempre lleva una chaqueta ligera para la lluvia: estamos en el trópico, y la lluvia es parte de nuestra magia.\nEntre julio y principios de agosto también ocurre el “veranillo”, un período corto con menos lluvias que muchos viajeros consideran un secreto bien guardado.\nSi visitas durante la estación seca, revisa nuestros [link], perfectos para disfrutar las mejores escapadas de verano en Costa Rica.",
+            "interLink": "/categories/:beachAdventures",
+            "interLinkText": "tours de varios días de Playa, Montaña y Sol"
+          },
+          "2": {
+            "question": "¿Debo cambiar dinero a colones costarricenses?",
+            "answer": "Los dólares estadounidenses y las principales tarjetas de crédito se aceptan ampliamente en Costa Rica. Sin embargo, para compras pequeñas en áreas rurales es recomendable llevar algunos colones costarricenses, ya que te dará mejores tasas y más comodidad. Puedes cambiar dinero fácilmente en el aeropuerto, bancos o casas de cambio locales."
+          },
+          "3": {
+            "question": "¿Es habitual dejar propina en Costa Rica?",
+            "answer": "No es obligatorio, pero siempre es bien recibido."
+          },
+          "4": {
+            "question": "¿Qué ropa debo llevar a Costa Rica?",
+            "answer": "Vístete para el clima tropical. Costa Rica es famosa por sus lluvias, así que siempre espera algo de lluvia—incluso en la estación seca (diciembre a abril). Empaca ropa ligera y transpirable, una chaqueta impermeable y zapatos cómodos para caminar.\nPara destinos de mayor altitud como volcanes y bosques nubosos, como nuestro [link], lleva un suéter o chaqueta ligera. Y recuerda: los pronósticos aquí son solo sugerencias—la lluvia a veces decide su propio horario.",
+            "interLink": "/categories/beachAdventures/:volcanoes",
+            "interLinkText": "Tour Arenal & Monteverde: Volcanes y Bosque Nuboso"
+          }
+        }
+      },
+      "wildlifeNature": {
+        "title": "Naturaleza y Vida Silvestre",
+        "questions": {
+          "5": {
+            "question": "¿Cuándo es la temporada de avistamiento de ballenas y desove de tortugas en Costa Rica?",
+            "answer": "De julio a noviembre Costa Rica vive la llamada temporada verde o lluviosa. Es la mejor época para experiencias únicas de avistamiento de ballenas y tortugas anidando. Los meses pico son agosto y septiembre, cuando las ballenas jorobadas y las tortugas marinas se pueden observar en abundancia.\nDescubre nuestros tours exclusivos de [link]",
+            "interLink": "/categories/beachAdventures/:turtlesAndWhales",
+            "interLinkText": "avistamiento de ballenas y anidación de tortugas en Costa Rica."
+          }
+        }
+      },
+      "toursServices": {
+        "title": "Tours y Servicios",
+        "questions": {
+          "6": {
+            "question": "¿Todos los tours son privados con Paticas Travel?",
+            "answer": "Sí. Todos nuestros tours, ya sean de un día o varios días, son exclusivos y hechos a la medida para ti y tu grupo. En Paticas Travel, nos especializamos en experiencias guiadas personalizadas en Costa Rica, diseñadas con comodidad, autenticidad y detalles memorables."
+          },
+          "7": {
+            "question": "¿Todos los guías de Paticas Travel están certificados?",
+            "answer": "Sí. Todos los guías de Paticas Travel son profesionales licenciados por el ICT (Instituto Costarricense de Turismo). Nuestro equipo garantiza experiencias seguras, auténticas y enriquecedoras en todo el país."
+          },
+          "8": {
+            "question": "¿Una vez que me uno al tour, hay costos adicionales?",
+            "answer": "La mayoría de nuestros tours son todo incluido, salvo que se indique lo contrario. Los gastos adicionales no están incluidos, como cenas, bebidas alcohólicas, compras personales, propinas o transporte opcional fuera del itinerario estándar (si se solicita).\nPara experiencias más largas, nuestros [link] en Costa Rica están diseñados para incluir casi todo—de modo que lo único que necesitas hacer es relajarte y disfrutar del viaje.",
+            "interLink": "/categories",
+            "interLinkText": "tours de varios días"
+          },
+          "9": {
+            "question": "¿Qué tipo de transporte se utiliza para los tours?",
+            "answer": "Proveemos vehículos modernos, cómodos y seguros con aire acondicionado y Wi-Fi gratuito. Dependiendo del tamaño de tu grupo, el transporte puede ser en un carro privado o shuttle—siempre asegurando una experiencia de viaje suave y agradable en Costa Rica."
+          },
+          "10": {
+            "question": "¿Ofrecen tarifas para niños?",
+            "answer": "Sí. Ofrecemos tarifas especiales para niños. Por favor contáctenos directamente para detalles, y personalizamos tu tour privado familiar en Costa Rica."
+          },
+          "11": {
+            "question": "¿Cuándo debo reservar mi tour en Costa Rica?",
+            "answer": "Recomendamos reservar tu tour lo antes posible para asegurar disponibilidad, especialmente durante la temporada alta (diciembre a abril).\nExperiencias populares como el [link] y el [link] se agotan rápido, por lo que reservar con antelación garantiza las mejores opciones para tu viaje personalizado.",
+            "interLink": "/one-day-tours/:manuelAntonio",
+            "interLinkText": "Tour Privado al Parque Nacional Manuel Antonio",
+            "interLink2": "/one-day-tours/:poasVolcano",
+            "interLinkText2": "Tour Privado al Volcán Poás con Degustación de Fresas Locales"
+          }
+        }
+      }
+    }
+  },
+  "termsAndConditionsView": {
+    "meta": {
+      "title": "Términos y Condiciones – Paticas Travel | Políticas de Reserva",
+      "description": "Revisa los Términos y Condiciones de Paticas Travel. Información sobre reservas, cambios y responsabilidades para garantizar una experiencia de lujo segura y confiable en Costa Rica."
+    },
+    "title": "Términos y Condiciones",
+    "intro": "En Paticas Travel estamos comprometidos a ofrecer experiencias inolvidables con total seguridad, lujo y transparencia. Estos Términos y Condiciones regulan aspectos importantes de nuestros servicios, incluyendo reservas, modificaciones, responsabilidades y limitaciones de responsabilidad. Al reservar con nosotros, el cliente acepta estas condiciones.",
+    "sections": {
+      "reservations": {
+        "title": "Reservas",
+        "items": [
+          "Las solicitudes de reservación se procesan en un plazo máximo de 36 horas. Una vez confirmada la disponibilidad, el cliente recibirá un correo electrónico con los detalles de la reserva.",
+          "Todas las reservas están sujetas a disponibilidad en el momento de la confirmación.",
+          "El cliente es responsable de proporcionar información precisa al momento de reservar (nombres, fechas de viaje, datos de contacto, etc.)."
+        ]
+      },
+      "modificationsAndLiability": {
+        "title": "Modificaciones y Responsabilidad",
+        "items": [
+          {
+            "title": "Modificaciones de itinerario: ",
+            "info": "Paticas Travel se reserva el derecho de ajustar o modificar itinerarios cuando sea necesario por razones operativas o de seguridad."
+          },
+          {
+            "title": "Factores fuera de nuestro control: ",
+            "info": "No podemos garantizar avistamientos de vida silvestre, condiciones climáticas específicas o fenómenos naturales."
+          },
+          {
+            "title": "Pertenencias personales: ",
+            "info": "El equipaje y los objetos personales son responsabilidad exclusiva del cliente."
+          },
+          {
+            "title": "Exención de responsabilidad: ",
+            "info": "Paticas Travel y sus representantes no serán responsables por pérdidas, gastos adicionales o incidentes ocasionados por:",
+            "subItems": [
+              "Retrasos o cambios en los itinerarios.",
+              "Robo, pérdida o daño de equipaje.",
+              "Enfermedades, accidentes o fallecimiento.",
+              "Condiciones climáticas adversas.",
+              "Huelgas, incendios, erupciones volcánicas, terremotos, inundaciones o epidemias.",
+              "Condiciones de senderos, ríos, carreteras o retrasos en transporte.",
+              "Conflictos armados u otros eventos de fuerza mayor."
+            ]
+          }
+        ]
+      },
+      "generalConditions": {
+        "title": "Condiciones Generales",
+        "text": "Todos nuestros servicios se brindan de acuerdo con la legislación costarricense y estándares internacionales de turismo seguro. Al confirmar una reserva, el cliente reconoce y acepta estos Términos y Condiciones."
+      },
+      "ourCommitment": {
+        "title": "Nuestro Compromiso",
+        "text": "En Paticas Travel trabajamos con claridad, transparencia y profesionalismo en cada etapa de tu viaje. Estos Términos y Condiciones están diseñados para proteger tanto a nuestros clientes como a los socios locales de alto nivel con los que colaboramos en Costa Rica, asegurando que cada experiencia de lujo sea segura, confiable e inolvidable."
+      }
+    }
+  },
+  "privacyPolicyView": {
+    "title": "Política de Privacidad",
+    "text": "En Paticas Travel valoramos la confianza que depositas en nosotros. Proteger tu información personal es una de nuestras mayores prioridades. Toda la información proporcionada por nuestros clientes será tratada con estricta confidencialidad y no será compartida con terceros, excepto cuando sea necesario para la correcta prestación del servicio.",
+    "sections": {
+      "informationWeCollect": {
+        "title": "Información que Recopilamos",
+        "text": "Al reservar o contactarnos, podemos solicitar:",
+        "items": [
+          "Nombre, correo electrónico y número de teléfono.",
+          "Detalles de pago (procesados de manera segura).",
+          "Preferencias de viaje para personalizar tu experiencia."
+        ]
+      },
+      "howWeUseYourInformation": {
+        "title": "Cómo Utilizamos tu Información",
+        "text": "Tus datos se utilizan exclusivamente para:",
+        "items": [
+          "Confirmar reservaciones y emitir facturas.",
+          "Personalizar y brindar los servicios de viaje contratados.",
+          "Comunicar actualizaciones relacionadas con tu reserva."
+        ],
+        "subText": "No vendemos ni compartimos datos personales con fines comerciales. La información solo se comparte con proveedores de confianza (como hoteles, empresas de transporte o aseguradoras) cuando es estrictamente necesario para garantizar el servicio reservado."
+      },
+      "dataProtection&Security": {
+        "title": "Protección y Seguridad de Datos",
+        "items": [
+          "Solicitar acceso a los datos personales que almacenamos.",
+          "Pedir la actualización o corrección de tu información.",
+          "Solicitar la eliminación de tus datos una vez finalizado el servicio."
+        ]
+      },
+      "yourRights": {
+        "title": "Tus Derechos",
+        "text": "Como cliente, tienes derecho a:",
+        "items": [
+          "Request access to the personal data we hold about you.",
+          "Ask for updates or corrections to your information.",
+          "Request deletion of your data once services are completed."
+        ],
+        "subText": "Para cualquier consulta relacionada con privacidad, contáctanos en"
+      },
+      "ourCommitment": {
+        "title": "Nuestro Compromiso",
+        "text": "Al reservar con Paticas Travel, puedes tener la tranquilidad de que tu información personal será tratada con profesionalismo, transparencia y total respeto a tu privacidad, de la misma manera en que cuidamos cada detalle de tus experiencias de lujo en Costa Rica."
+      }
+    }
+  },
+  "cancellationPolicyView": {
+    "title": "Política de Cancelación",
+    "intro": "En Paticas Travel entendemos que los planes de viaje pueden cambiar. Nuestra política de cancelación ha sido diseñada para ofrecer claridad, equidad y flexibilidad, garantizando un equilibrio entre nuestros viajeros y los socios locales que hacen posible cada experiencia de lujo.",
+    "sections": {
+      "refundconditions": {
+        "title": "Condiciones de Reembolso",
+        "items": [
+          {
+            "title": "Más de 22 días antes de la fecha del tour:",
+            "text": "Reembolso total, sin penalización."
+          },
+          {
+            "title": "Entre 22 y 12 días antes:",
+            "text": "Reembolso del 70%."
+          },
+          {
+            "title": "Entre 11 y 9 días antes:",
+            "text": "Reembolso del 50%."
+          },
+          {
+            "title": "Menos de 9 días antes:",
+            "text": "No aplica reembolso."
+          }
+        ],
+        "text": "Si los servicios incluyen hoteles u otros proveedores externos, el reembolso también dependerá de las políticas individuales de dichos proveedores."
+      },
+      "specialCircumstances": {
+        "title": "Circunstancias Especiales",
+        "items": [
+          {
+            "title": "Motivos médicos: ",
+            "text": "El cliente podrá solicitar un reembolso o crédito presentando un certificado médico válido, sujeto a las políticas de los proveedores."
+          },
+          {
+            "title": "Fuerza mayor:",
+            "text": "Situaciones como desastres naturales, huelgas o condiciones climáticas extremas serán atendidas con flexibilidad, siempre priorizando la seguridad."
+          }
+        ]
+      },
+      "nonRefundableCases": {
+        "title": "Casos No Reembolsables",
+        "text": "Si el cliente decide voluntariamente no utilizar parte de los servicios incluidos en su itinerario, sin una razón válida reconocida por Paticas Travel, no se aplicará reembolso."
+      },
+      "ourCommitment": {
+        "title": "Nuestro Compromiso",
+        "text": "Nos comprometemos a gestionar cada caso con transparencia y respeto, para que nuestros viajeros reserven con total confianza. Al establecer términos claros, protegemos tanto a nuestros clientes como a los negocios locales de alto nivel que orgullosamente apoyamos en Costa Rica."
+      }
+    }
+  },
+  "paymentMethods": {
+    "title": "Métodos de Pago",
+    "text": "En Paticas Travel ofrecemos opciones de pago seguras, flexibles y transparentes, diseñadas para viajeros internacionales que buscan confiabilidad y tranquilidad al reservar su experiencia de lujo en Costa Rica. Todas las transacciones se gestionan a través de plataformas reconocidas para garantizar seguridad y eficiencia.",
+    "sections": {
+      "onlinePayment": {
+        "title": "Pagos en línea con Peek Pro",
+        "text": "Procesamos los pagos a través de Peek Pro, una plataforma de reservas y pagos globalmente reconocida en la industria del turismo. Esto asegura que cada transacción esté encriptada y sea 100% segura.",
+        "items": [
+          {
+            "title": "Métodos aceptados: ",
+            "text": "principales tarjetas de crédito y débito."
+          },
+          {
+            "title": "Enlace de pago seguro: ",
+            "text": "nuestros diseñadores de viaje pueden enviarte un enlace personalizado para completar tu reserva de manera rápida y confiable."
+          },
+          {
+            "title": "PayPal: ",
+            "text": "disponible como opción digital adicional de pago."
+          }
+        ],
+        "note": "Nota: ",
+        "subText": "Todos nuestros precios publicados ya incluyen los impuestos de venta en Costa Rica. En el caso de pagos en línea procesados mediante Peek Pro o PayPal, los cargos por procesamiento de la plataforma corren por cuenta del cliente. Esta política garantiza total transparencia y nos permite mantener precios competitivos mientras seguimos apoyando a las comunidades costarricenses."
+      },
+      "bankTransfer": {
+        "title": "Transferencias bancarias (nacionales e internacionales)",
+        "text": "Para clientes que prefieran realizar transferencias bancarias, ponemos a disposición una cuenta en dólares estadounidenses (USD) en Costa Rica.",
+        "items": [
+          "Los detalles completos de la cuenta (número de cuenta, código SWIFT/BIC, nombre del beneficiario e identificación fiscal) se comparten de manera segura con reservas confirmadas.",
+          "Las comisiones por transferencia bancaria e internacionales son responsabilidad del cliente.",
+          "Todos los pagos deben realizarse en dólares estadounidenses (USD)."
+        ]
+      },
+      "bookWithUs": {
+        "title": "¿Por qué reservar con Paticas Travel?",
+        "items": [
+          "Diversos métodos de pago seguros y confiables.",
+          "Comunicación transparente sobre tarifas y condiciones.",
+          "Confirmación inmediata una vez recibido el pago."
+        ],
+        "text": "Al elegir Paticas Travel, puedes tener la certeza de que tu proceso de reserva será claro, profesional y totalmente seguro, tal como tu experiencia de viaje en Costa Rica."
+      }
+    }
+  },
+  "sustainability": {
+    "title": "Sostenibilidad en Paticas Travel",
+    "subTitle": "Lujo con Propósito – Conectando personas, naturaleza y cultura.",
+    "text": "En Paticas Travel, creemos que cada viaje tiene el poder de transformar — no solo a quien viaja, sino también a las personas, comunidades y ecosistemas que hacen de Costa Rica un país extraordinario. Nuestra filosofía de Lujo con Propósito significa crear experiencias privadas y personalizadas que combinan comodidad, autenticidad y responsabilidad, asegurando que cada aventura deje una huella positiva.",
+    "sections": {
+      "sustainabilityCommitment": {
+        "title": "Nuestro Compromiso con la Sostenibilidad",
+        "text": "Nuestro modelo de sostenibilidad se guía por los tres pilares del turismo responsable definidos por el Instituto Costarricense de Turismo (ICT):",
+        "items": [
+          {
+            "title": "Ambiental: ",
+            "text": "reducir nuestra huella ecológica y proteger la biodiversidad."
+          },
+          {
+            "title": "Sociocultural: ",
+            "text": "fortalecer las comunidades locales, las tradiciones y la identidad cultural."
+          },
+          {
+            "title": "Económico:",
+            "text": "generar oportunidades justas y prosperidad duradera para pequeños emprendedores y aliados locales."
+          }
+        ],
+        "subText": "Para nosotros, la sostenibilidad no es un complemento — está integrada en cada etapa de nuestras operaciones, itinerarios y colaboraciones."
+      },
+      "environmentalResponsibility": {
+        "title": "Responsabilidad Ambiental",
+        "text": "Cada tour está diseñado para respetar la naturaleza, minimizar el impacto ambiental e inspirar a viajeros conscientes y responsables. Operamos en armonía con la biodiversidad costarricense, garantizando que nuestros huéspedes experimenten el país de forma significativa y sostenible.",
+        "subTitle": "Nuestras acciones incluyen:",
+        "items": [
+          "Sustituir los plásticos de un solo uso por botellas reutilizables para nuestros viajeros.",
+          "Ofrecer empaques biodegradables o compostables para snacks y picnics.",
+          "Aplicar el principio “Leave No Trace” (no dejar rastro) en todas nuestras experiencias.",
+          "Clasificar y reciclar residuos orgánicos, vidrio, aluminio y plástico tanto en nuestras oficinas como durante los tours.",
+          "Colaborar con programas municipales y comunitarios de reciclaje en las regiones que visitamos.",
+          "Promover rutas de bajo impacto y trabajar exclusivamente con guías naturalistas certificados.",
+          "Incluir experiencias donde los viajeros siembran árboles nativos, contribuyendo a la restauración de bosques y proyectos de reforestación local."
+        ],
+        "subText": "Con estas acciones, no solo reducimos nuestra huella ambiental, sino que también fomentamos la educación y conciencia ecológica entre nuestros visitantes."
+      },
+      "communityCommitment": {
+        "title": "Compromiso Comunitario y Cultural",
+        "text": "Desde nuestros inicios, Paticas Travel ha trabajado de la mano con familias rurales, artesanos, agricultores y pequeños negocios locales en toda Costa Rica. Creemos que el verdadero lujo se encuentra en la conexión humana, la autenticidad cultural y la prosperidad compartida.",
+        "subTitle": "Alianzas con Negocios Locales",
+        "subText": "Colaboramos con más de 70 socios locales en distintas regiones del país, fortaleciendo las economías rurales, el comercio justo y la identidad cultural costarricense.",
+        "itemsTitle": "Entre nuestros aliados se destacan:",
+        "items": [
+          {
+            "title": "Fincas familiares de fresas en Poás, ",
+            "text": "donde los viajeros aprenden sobre el cultivo y degustan productos elaborados artesanalmente."
+          },
+          {
+            "title": "Productores de café con prácticas sostenibles, ",
+            "text": "que comparten con los visitantes el arte del café costarricense desde la semilla hasta la taza."
+          },
+          {
+            "title": "Artesanos en Sarchí, ",
+            "text": "creadores de carretas típicas pintadas a mano, muebles y artesanías elaboradas con madera de origen responsable."
+          },
+          {
+            "title": "Productores tradicionales de Guanacaste, ",
+            "text": "que elaboran rosquillas, tanelas y dulces típicos que conservan el patrimonio culinario regional."
+          }
+        ],
+        "subText2": "Estas alianzas acercan a los viajeros a las tradiciones auténticas de Costa Rica, asegurando que el turismo genere beneficios reales y directos para las familias locales.",
+        "subTitle2": "Nuestras Acciones Continuas",
+        "items2": [
+          "Incorporar experiencias culturales auténticas, como talleres de artesanía, cocina tradicional y visitas guiadas por anfitriones locales.",
+          "Incluir souvenirs hechos a mano por artesanos costarricenses en cada experiencia, promoviendo el consumo responsable y la apreciación cultural.",
+          "Desarrollar el programa “Luxury Picnic Experience”, con productos 100% locales — quesos artesanales, frutas de temporada y pan casero de pequeñas fincas regionales.",
+          "Brindar apoyo económico y voluntariado a la Fundación Buscadores de Perlas, organización sin fines de lucro que empodera a niños, mujeres y adultos mayores mediante programas de inglés, música, nutrición, manualidades y agroecología.",
+          "Fomentar la igualdad de género y la inclusión laboral, priorizando la contratación de guías, choferes y coordinadores locales, garantizando que las oportunidades y los ingresos se mantengan en manos costarricenses."
+        ],
+        "subText3": "A través de estas iniciativas, el turismo se convierte en una herramienta de desarrollo humano y social, generando ingresos sostenibles y preservando el orgullo cultural costarricense."
+      },
+      "economicAndSocialImpact": {
+        "title": "Impacto Económico y Social",
+        "text": "Guiados por nuestra filosofía de Lujo con Propósito, cada experiencia de Paticas Travel genera un impacto económico tangible que permanece en Costa Rica.\n\nNos aseguramos de que el turismo apoye directamente a quienes hacen de este país un destino tan especial: su gente, sus artesanos y sus comunidades.\n\nNuestras prácticas económicas sostenibles incluyen:",
+        "items": [
+          "Garantizar que cada tour beneficie directamente a pequeños proveedores y negocios familiares.",
+          "Promover el turismo nacional mediante campañas dirigidas al público costarricense.",
+          "Fomentar relaciones comerciales justas y duraderas con nuestros aliados y proveedores locales.",
+          "Apoyar la capacitación y el desarrollo de habilidades para mejorar la calidad del servicio y las prácticas ambientales."
+        ],
+        "subText": "Cada viaje con Paticas Travel fortalece una cadena de valor sostenible que genera bienestar, desarrollo y empoderamiento en todo el país."
+      },
+      "ourResultsAndImpact": {
+        "title": "Nuestros Resultados e Impacto",
+        "text": "Nuestro trabajo constante se traduce en resultados medibles y duraderos que refuerzan el liderazgo de Costa Rica como destino de turismo sostenible a nivel mundial.\n\nAlgunos de nuestros logros incluyen:",
+        "subTitle": "Impacto Ambiental",
+        "items": [
+          "Reducción significativa del uso de plásticos en todas nuestras operaciones.",
+          "Participación activa en proyectos de reforestación y protección de ecosistemas locales.",
+          "Educación ambiental para visitantes nacionales e internacionales."
+        ],
+        "subTitle1": "Simpacto Sociocultural",
+        "items1": [
+          "Preservación de la artesanía, gastronomía y tradiciones rurales.",
+          "Inclusión de más de 70 aliados rurales y artesanos en nuestra red turística.",
+          "Prácticas de pago justo y promoción del trabajo artesanal y agrícola.",
+          "Fortalecimiento del orgullo cultural a través de experiencias auténticas y significativas."
+        ],
+        "subTitle2": "Impacto Económico",
+        "items2": [
+          "Distribución equitativa de ingresos entre socios rurales y comunitarios.",
+          "Apoyo continuo a la Fundación Buscadores de Perlas, mejorando la calidad de vida de grupos vulnerables.",
+          "Creación de empleo local digno en guías, transporte y coordinación de tours"
+        ]
+      },
+      "ourPromise": {
+        "title": "Nuestra Promesa",
+        "text": "En Paticas Travel, la sostenibilidad no es una certificación, es nuestra forma de vivir y trabajar. Nos enorgullece representar un modelo de turismo de lujo con conciencia, donde cada experiencia combina confort, autenticidad y propósito.\n\nAl viajar con nosotros, ayudas a proteger los ecosistemas de Costa Rica, a preservar su cultura y a impulsar las comunidades que hacen de este país un destino verdaderamente extraordinario.\n\nPorque para nosotros, viajar y vivir significan lo mismo."
+      }
+    }
   }
 }

@@ -1,8 +1,6 @@
 import { ChangeEvent, ReactNode } from "react";
 
-interface PassengerInfo extends UserInfo {
-  passportID: string;
-}
+type ID = string | number;
 
 type BannerType = {
   image: string;
@@ -10,7 +8,14 @@ type BannerType = {
   description: string;
 };
 
+type BreadcrumbType = {
+  title: string;
+  id: string;
+  url: string;
+}
+
 type BlogType = {
+  id: ID;
   picture: string;
   title: string;
   date: string;
@@ -37,7 +42,9 @@ type BookingTourType = {
 };
 
 type CategoryType = {
+  id: ID;
   title: string;
+  shortTitle: string;
   image: string;
   description: string;
   tours: Array<TourType>;
@@ -50,8 +57,21 @@ type CompanyValues = {
   img: string;
 };
 
+type FAQType = {
+  question: string;
+  answer: string;
+  interLink?: string[];
+  interLinkText?: string[]
+  id: ID;
+};
+
+type FAQTypeCategory = Array<{
+  category: string;
+  questions: FAQType[]
+}>
+
 type FormError = {
-  id: string;
+  id: ID;
   error: string;
 };
 
@@ -84,6 +104,21 @@ type ItineraryType = {
   mealsIncluded?: string;
 };
 
+type MessageFormField = {
+  name: "userName" | "email" | "description";
+  type: string;
+  title: string;
+};
+
+interface PassengerInfo extends UserInfo {
+  passportID: string;
+}
+
+type PathObject = {
+  name: string;
+  link: string;
+};
+
 type PostCarrouselProps = {
   listLength: number;
   children: ReactNode;
@@ -112,6 +147,11 @@ type StepType = {
   label: string;
 };
 
+type StoredDataTypeContextBlog = {
+  selectedBlog: BlogType;
+  blogs: Array<BlogType>;
+};
+
 type StoredDataTypeContextTour = {
   selectedCategory: CategoryType;
   categories: Array<CategoryType>;
@@ -120,15 +160,12 @@ type StoredDataTypeContextTour = {
   booking: BookingTourType;
 };
 
-type StoredDataTypeContextBlog = {
-  selectedBlog: BlogType;
-  blogs: Array<BlogType>
-};
-
 type TourType = {
+  id: ID;
   img: string;
   title: string;
-  places: Array<string>;
+  shortTitle: string;
+  places?: Array<string>;
   daysAndNights: string;
   days: number;
   description: string;
@@ -138,6 +175,9 @@ type TourType = {
   itinerary: Array<ItineraryType>;
   prices: Array<PriceType>;
   childsPrice: number;
+  peekLink: string;
+  aproxHours?: string;
+  suggestedTours?: Array<string>;
 };
 
 type UserInfo = {
@@ -147,26 +187,32 @@ type UserInfo = {
   phoneNumber?: string;
 };
 
+
 export type {
   BannerType,
+  BreadcrumbType,
   BlogType,
   BookingFormProps,
   BookingTourType,
   CategoryType,
   CompanyValues,
+  FAQType,
+  FAQTypeCategory,
   FormError,
   FormField,
   FormFieldsType,
   Founder,
   ItineraryType,
+  MessageFormField,
   PassengerInfo,
+  PathObject,
   PostCarrouselProps,
   PriceType,
   ReviewType,
   Stat,
   StepType,
-  StoredDataTypeContextTour,
   StoredDataTypeContextBlog,
+  StoredDataTypeContextTour,
   TourType,
-  UserInfo
+  UserInfo,
 };

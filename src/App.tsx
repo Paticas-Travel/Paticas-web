@@ -6,6 +6,7 @@ import Footer from "./components/footer/Footer";
 import { TourProvider } from "./context/TourContext";
 import { BlogProvider } from "./context/BlogContext";
 import Category from "./layout/Category/Category";
+import OneDayTour from "./layout/OneDayTour/OneDayTour";
 import Tour from "./layout/Tour/Tour";
 import ScrollTop from "./components/scrollTop/ScrollTop";
 import BookingTour from "./layout/Booking/BookingTour";
@@ -16,30 +17,50 @@ import Blog from "./layout/Blog/Blog";
 import Blogs from "./layout/Blogs/Blogs";
 import Tours from "./layout/Tours/Tours";
 import Contact from "./layout/Contact/Contact";
+import Breadcrumb from "./components/breadcrumb/Breadcrumb";
+import { useLocation } from "react-router";
+import TermsConditions from "./layout/Terms&Conditions/Terms&Conditions";
+import PrivacyPolitics from "./layout/PrivacyPolitics/PrivacyPolitics";
+import CancellationPolitics from "./layout/CancellationPolitics/CancellationPolitics";
+import PaymentMethods from "./layout/PaymentMethods/PaymentMethods";
+import Sustainability from "./layout/Sustainability/Sustainability";
+import FAQs from "./layout/FAQs/FAQs";
 
 function App() {
   const { i18n } = useTranslation();
+  const location = useLocation();
   useEffect(() => { i18n.changeLanguage(window.navigator.language) }, [i18n]);
   return (
-    <TourProvider>
-      <BlogProvider>
-        <ScrollTop />
-        <Header />
-        <Routes>
-          <Route path="/" element={<Main />} />
-          <Route path="/categories" element={<OurTours />} />
-          <Route path="/category/:title" element={<Category />} />
-          <Route path="/tours" element={<Tours />} />
-          <Route path="/tour/detailed" element={<Tour />} />
-          <Route path="/tour/booking" element={<BookingTour />} />
-          <Route path="/about-us" element={<AboutUs />} />
-          <Route path="/blogs" element={<Blogs />} />
-          <Route path="/blog/:title" element={<Blog />} />
-          <Route path="/contact" element={<Contact />} />
-        </Routes>
-        <Footer />
-      </BlogProvider>
-    </TourProvider>
+    <>
+      <Header />
+      {window.location.pathname !== '/' && <Breadcrumb path={location.pathname} />}
+      <TourProvider>
+        <BlogProvider>
+          <ScrollTop />
+          <Routes>
+            <Route path="/" element={<Main />} />
+            <Route path="/categories" element={<OurTours />} />
+            <Route path="/categories/:id" element={<Category />} />
+            <Route path="/one-day-tours" element={<OneDayTour />} />
+            <Route path="/one-day-tours/:tourId" element={<Tour />} />
+            <Route path="/multi-day-tours" element={<Tours />} />
+            <Route path="/categories/:categoryId/:tourId" element={<Tour />} />
+            <Route path="/categories/:categoryId/:tourId/booking" element={<BookingTour />} />
+            <Route path="/about-us" element={<AboutUs />} />
+            <Route path="/blogs" element={<Blogs />} />
+            <Route path="/blogs/:id" element={<Blog />} />
+            <Route path="/contact" element={<Contact showForm />} />
+            <Route path="/terms&conditions" element={<TermsConditions />} />
+            <Route path="/privacy-policy" element={<PrivacyPolitics />} />
+            <Route path="/cancellation-policy" element={<CancellationPolitics />} />
+            <Route path="/payment" element={<PaymentMethods />} />
+            <Route path="/sustainability" element={<Sustainability />} />
+            <Route path="/faqs" element={<FAQs />} />
+          </Routes>
+        </BlogProvider>
+      </TourProvider>
+      <Footer />
+    </>
   );
 }
 
